@@ -5,6 +5,26 @@ const character2Select = document.getElementById('character2');
 const generateButton = document.getElementById('generate-button');
 const outputDiv = document.getElementById('fight-scene-output');
 
+// Preference elements
+const includeDialogueCheckbox = document.getElementById('include-dialogue');
+const violenceLevelSlider = document.getElementById('violence-level');
+const violenceValueSpan = document.getElementById('violence-value');
+const lengthSlider = document.getElementById('length-slider');
+const lengthValueSpan = document.getElementById('length-value');
+
+// Map slider values to text
+const violenceLabels = ["Mild", "Moderate", "Intense", "Extreme", "Brutal"];
+const lengthLabels = ["Short", "Medium", "Long", "Very Long", "Marathon"];
+
+// Update slider value displays
+violenceLevelSlider.addEventListener('input', () => {
+    violenceValueSpan.textContent = violenceLabels[violenceLevelSlider.value - 1];
+});
+
+lengthSlider.addEventListener('input', () => {
+    lengthValueSpan.textContent = lengthLabels[lengthSlider.value - 1];
+});
+
 // Populate dropdowns
 function populateDropdowns() {
     // Clear existing options to avoid duplicates on subsequent calls (though unlikely in this simple app)
@@ -26,12 +46,20 @@ function populateDropdowns() {
     // Set initial values (optional)
     character1Select.value = "Goku (Dragon Ball)";
     character2Select.value = "Superman (DC)";
+
+    // Initialize slider value displays
+    violenceValueSpan.textContent = violenceLabels[violenceLevelSlider.value - 1];
+    lengthValueSpan.textContent = lengthLabels[lengthSlider.value - 1];
 }
 
 // Generate fight scene
 async function generateFightScene() {
     const char1 = character1Select.value;
     const char2 = character2Select.value;
+
+    const includeDialogue = includeDialogueCheckbox.checked;
+    const violenceLevel = parseInt(violenceLevelSlider.value); // Get numerical value
+    const lengthLevel = parseInt(lengthSlider.value); // Get numerical value
 
     if (!char1 || !char2) {
         outputDiv.innerHTML = "<p>Please select two characters.</p>";
@@ -47,8 +75,36 @@ async function generateFightScene() {
     outputDiv.innerHTML = "<p>Generating epic fight scene...</p>";
 
     try {
-        // Modified prompt to request violent, eventful, and long fight scene
-        const prompt = `Write a very long, extremely violent, and eventful fight scene between ${char1} and ${char2}. Describe their most powerful abilities being used in brutal detail. Focus on the intense action, devastating blows, environmental destruction, and a clear, possibly gruesome, winner or conclusion. Make it feel like a climactic battle, spanning several paragraphs.`;
+        // Construct prompt based on preferences
+        let prompt = `Write a fight scene between ${char1} and ${char2}.`;
+
+        // Add violence level detail
+        const violenceDescription = violenceLabels[violenceLevel - 1].toLowerCase();
+        prompt += ` The violence level should be ${violenceDescription}. Describe abilities and impacts with detail appropriate for this level.`;
+
+        // Add length detail
+        const lengthDescription = lengthLabels[lengthLevel - 1].toLowerCase();
+        let lengthInstruction = "";
+        switch(lengthLevel) {
+            case 1: lengthInstruction = "Make it short and concise."; break;
+            case 2: lengthInstruction = "Make it a medium-length battle."; break;
+            case 3: lengthInstruction = "Make it a long, detailed fight."; break;
+            case 4: lengthInstruction = "Make it a very long, extensive fight scene spanning multiple paragraphs."; break;
+            case 5: lengthInstruction = "Make it an extremely long, marathon-length battle with many twists and turns."; break;
+        }
+        prompt += ` ${lengthInstruction}`;
+
+
+        // Add dialogue preference
+        if (includeDialogue) {
+            prompt += ` Include dialogue where appropriate, showing their personalities and reactions during the fight.`;
+        } else {
+            prompt += ` Do NOT include any dialogue. Focus solely on the action and description.`;
+        }
+
+        // Add general instructions for tone and detail
+        prompt += ` Focus on intense action, devastating blows, environmental destruction, and a clear winner or conclusion. Make it feel like a climactic battle.`;
+
 
         const completion = await websim.chat.completions.create({
             messages: [
