@@ -105,12 +105,14 @@ async function generateFightScene() {
         // Add general instructions for tone and detail
         prompt += ` Focus on intense action, devastating blows, environmental destruction, and a clear winner or conclusion. Make it feel like a climactic battle.`;
 
+        // Add instruction to include a winner
+        prompt += ` Conclude the scene with a clear winner stated explicitly.`;
 
         const completion = await websim.chat.completions.create({
             messages: [
                 {
                     role: "system",
-                    content: "You are a creative writer specializing in over-the-top, violent, and action-packed crossover fantasy/sci-fi fight scenes. Write incredibly engaging and dynamic battles between disparate characters, focusing on high stakes and visceral detail.",
+                    content: "You are a creative writer specializing in over-the-top, violent, and action-packed crossover fantasy/sci-fi fight scenes. Write incredibly engaging and dynamic battles between disparate characters, focusing on high stakes and visceral detail. Always end with a clear winner.",
                 },
                 {
                     role: "user",
