@@ -422,7 +422,7 @@ export const characters = [
     "SCP-4666 (The Yule Man) (SCP Foundation)",
     "SCP-5000 (Why?) (SCP Foundation)", // Suit, but involves a wearer
     "SCP-914 (The Clockworks) (SCP Foundation)", // Object, but interactions can be fights
-    "SCP-018 (Super Ball) (SCP Foundation)", // Object, but very destructive
+    "SCP-018 (Super Ball) (SCP Foundation)", // Object, very destructive
     "SCP-090 (Apollon's Chess Clock) (SCP Foundation)", // Object, indirect threat
     "SCP-008 (Zombie Plague) (SCP Foundation)", // Pathogen, maybe a carrier?
     "SCP-017 (The Shadow Man) (SCP Foundation)",
@@ -462,4 +462,85 @@ export const characters = [
     "SCP-6500 (Meditations on a Dying World) (SCP Foundation)", // Vast concept, maybe fight fragments/manifestations
     "SCP-8000 (The Last Ride of the Day) (SCP Foundation)", // New SCP-8000 proposal needed as this number is free
     "SCP-9999 (The Shadow Archetype) (SCP Foundation)", // Example placeholder for a powerful SCP-9000+
+    // Indie Horror Game Characters
+    "Freddy Fazbear (Five Nights at Freddy's)",
+    "Bonnie the Bunny (Five Nights at Freddy's)",
+    "Chica the Chicken (Five Nights at Freddy's)",
+    "Foxy the Pirate Fox (Five Nights at Freddy's)",
+    "Golden Freddy (Five Nights at Freddy's)",
+    "Springtrap (Five Nights at Freddy's)",
+    "Circus Baby (Five Nights at Freddy's)",
+    "The Protaganist/Security Guard (Five Nights at Freddy's)", // Could be any of the playable characters
+    "Granny (Granny)",
+    "Baldi (Baldi's Basics in Education and Learning)",
+    "Monster (Darkwood)",
+    "The Stalker (Darkwood)",
+    "Isaac Clarke (Dead Space)", // Often considered indie due to development size, fits horror
+    "Amanda Ripley (Alien: Isolation)", // Indie-ish due to developer size, fits horror
+    "Madotsuki (Yume Nikki)", // Classic indie psychological horror
+    "Sans (Undertale)", // Not strictly horror, but has horror elements/boss fights
+    "Flowey (Undertale)", // Definitely has horror elements
+    "The Batter (OFF)", // Indie RPG with horror elements
+    "The Specter (Phasmophobia)", // Any ghost type from Phasmophobia could work
+    "Monika (Doki Doki Literature Club!)", // Meta-horror
+    "The Creature (Fran Bow)", // From a point-and-click horror
+    "Meat Boy (Super Meat Boy)", // Not horror, but the sequel has horror elements
+    "Amanda the Adventurer (Amanda the Adventurer)",
+    "Wooly (Amanda the Adventurer)",
+    "Huggy Wuggy (Poppy Playtime)",
+    "Mommy Long Legs (Poppy Playtime)",
+    "Boxy Boo (Poppy Playtime)",
+    "Player (Poppy Playtime)",
+    "Mr. Hopp (Mr. Hopp's Playhouse)",
+    "Mr. Stripes (Mr. Hopp's Playhouse)",
+    "Ms. Bo (Mr. Hopp's Playhouse)",
+    "Mandy (Mr. Hopp's Playhouse)",
+    "Mr. Mix (Mr. Mix)", // Early indie horror game
+    "Amnesia Monster (Amnesia: The Dark Descent)", // Any of the creatures like the Gatherers
+    "Daniel (Amnesia: The Dark Descent)", // Protagonist
+    "Sebastian Castellanos (The Evil Within)", // Indie-adjacent horror
+    "Ruvik (The Evil Within)",
+    "Laura (The Evil Within)",
+    "The Visitor (Faith: The Unholy Trinity)", // Retro horror
+    "John Ward (Faith: The Unholy Trinity)", // Protagonist
+    "The Beast (Cult of the Lamb)", // Horror-adjacent rogue-like
+    "The Lamb (Cult of the Lamb)", // Protagonist
+    "Mortimer Handford (Hello Puppets!)",
+    "Riley (Hello Puppets!)",
+    "The Host (Iron Lung)", // Environmental horror
+    "The Diver (Iron Lung)", // Protagonist
+    "The Entity (Dead by Daylight)", // Overarching villain, could manifest
+    "The Trapper (Dead by Daylight)", // Killer
+    "The Nurse (Dead by Daylight)", // Killer
+    "The Huntress (Dead by Daylight)", // Killer
+    "The Spirit (Dead by Daylight)", // Killer
+    "The Trickster (Dead by Daylight)", // Killer
+    "The Nemesis (Dead by Daylight)", // Guest Killer (Resident Evil)
+    "The Dredge (Dead by Daylight)", // Killer
+    "A Survivor (Dead by Daylight)", // Generic survivor
+    "Six (Little Nightmares)",
+    "Mono (Little Nightmares)",
+    "The Maw (Little Nightmares)", // Location as an antagonist
+    "The Thin Man (Little Nightmares)",
+    "The Craftsman (My Friendly Neighborhood)", // Puppets from the game
+    "Ricky (My Friendly Neighborhood)",
+    "Norman (My Friendly Neighborhood)",
+    "Lenny (My Friendly Neighborhood)",
+    "The Antagonist (Layers of Fear)", // The Painter, Musician, or Actor
+    "Poppy Playtime Doll (Poppy Playtime)", // The titular doll
+    "The Guardian (Bendy and the Ink Machine)", // Protagonist
+    "Ink Bendy (Bendy and the Ink Machine)",
+    "Alice Angel (Bendy and the Ink Machine)",
+    "Boris the Wolf (Bendy and the Ink Machine)",
+    "The Projectionist (Bendy and the Ink Machine)",
+    "The Lost Ones (Bendy and the Ink Machine)",
+    "The Collector (Dark Deception)", // Main antagonist
+    "Penny the Chicken (Dark Deception)", // Enemy type
+    "Agatha (Dark Deception)", // Enemy type
+    "Doom Ducky (Dark Deception)", // Enemy type
+    "Clown Gremlins (Dark Deception)", // Enemy type
+    "Mama Bear (Dark Deception)", // Enemy type
+    "Lucky (Dark Deception)", // Enemy type
+    "Joy Joy Gang (Dark Deception)", // Enemy group
+    "Malak (Dark Deception)", // Boss
 ];
