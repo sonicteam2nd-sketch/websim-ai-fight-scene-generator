@@ -378,7 +378,7 @@ export const characters = [
     "Zoey (Left 4 Dead)",
     "Louis (Left 4 Dead)",
     "Francis (Left 4 Dead)",
-    // SCP Characters
+    // SCP Foundation Characters & Anomalies
     "SCP-049 (The Plague Doctor) (SCP Foundation)",
     "SCP-096 (The Shy Guy) (SCP Foundation)",
     "SCP-173 (The Sculpture) (SCP Foundation)",
@@ -398,5 +398,68 @@ export const characters = [
     "The Serpent's Hand Member (SCP Foundation)",
     "Church of the Broken God Follower (SCP Foundation)",
     "Fifth Church Follower (SCP Foundation)",
-    "Anderson Robotics Unit (SCP Foundation)"
+    "Anderson Robotics Unit (SCP Foundation)",
+    // More SCPs
+    "SCP-001 (Scarlet King) (SCP Foundation)", // Example of a powerful SCP-001 proposal
+    "SCP-053 (The Young Girl) (SCP Foundation)",
+    "SCP-055 (Unknown) (SCP Foundation)", // Hard to describe, but possible
+    "SCP-066 (Eric's Toy) (SCP Foundation)",
+    "SCP-076 (Able) (SCP Foundation)",
+    "SCP-093 (Red Sea Object) (SCP Foundation)",
+    "SCP-166 (Teenage Succubus) (SCP Foundation)",
+    "SCP-231-7 (Crimson King's Bride) (SCP Foundation)", // If interpreting 231
+    "SCP-457 (Burning Man) (SCP Foundation)",
+    "SCP-500 (Panacea) (SCP Foundation)", // Item, but can be a factor
+    "SCP-939 (With Many Voices) (SCP Foundation)",
+    "SCP-999 (The Tickle Monster) (SCP Foundation)",
+    "SCP-1000 (Bigfoot) (SCP Foundation)",
+    "SCP-1048 (Builder Bear) (SCP Foundation)",
+    "SCP-1128 (Aquatic Horror) (SCP Foundation)",
+    "SCP-1471 (MalO ver1.0.0) (SCP Foundation)", // Digital, but can manifest
+    "SCP-2000 (Deus Ex Machina) (SCP Foundation)", // Site/Process, maybe personification?
+    "SCP-2521 (●●|●●●●●|●●|●) (SCP Foundation)", // Can't be named... interesting challenge
+    "SCP-3000 (Anantashesha) (SCP Foundation)",
+    "SCP-4666 (The Yule Man) (SCP Foundation)",
+    "SCP-5000 (Why?) (SCP Foundation)", // Suit, but involves a wearer
+    "SCP-914 (The Clockworks) (SCP Foundation)", // Object, but interactions can be fights
+    "SCP-018 (Super Ball) (SCP Foundation)", // Object, but very destructive
+    "SCP-090 (Apollon's Chess Clock) (SCP Foundation)", // Object, indirect threat
+    "SCP-008 (Zombie Plague) (SCP Foundation)", // Pathogen, maybe a carrier?
+    "SCP-017 (The Shadow Man) (SCP Foundation)",
+    "SCP-023 (Black Shuck) (SCP Foundation)",
+    "SCP-098 (Scuttlers) (SCP Foundation)",
+    "SCP-105 (Iris) (SCP Foundation)", // Human anomaly
+    "SCP-134 (Star-Eyed Child) (SCP Foundation)", // Human anomaly
+    "SCP-191 (Cyborg Child) (SCP Foundation)", // Human anomaly
+    "SCP-239 (The Child Sorceress) (SCP Foundation)", // Very powerful human
+    "SCP-343 (God) (SCP Foundation)", // Arguably God
+    "SCP-529 (Josie the Half-Cat) (SCP Foundation)", // Mostly harmless, comedic potential
+    "SCP-610 (The Flesh That Hates) (SCP Foundation)", // Area/Spread, can be a fight against affected
+    "SCP-689 (Haunted Statue) (SCP Foundation)", // Unseen, deadly
+    "SCP-953 (Polymorphic Humanoid) (SCP Foundation)", // Kitsune
+    "SCP-1762 (Where the Dragons Went) (SCP Foundation)", // Sad, but could fight something else?
+    "SCP-3001 (Red Reality) (SCP Foundation)", // Environmental threat, could fight someone trying to escape
+    "SCP-3999 (I Am This Article) (SCP Foundation)", // Meta, difficult to portray but possible
+    "SCP-5031 (Yet Another Murder Monster) (SCP Foundation)", // Wants to cook
+    "SCP-5999 (This is Fine) (SCP Foundation)", // Complex, maybe fight the manifestation?
+    "SCP-6000 (The Serpent, the Moose, and the Wanderer's Library) (SCP Foundation)", // Vast concept, maybe fight manifestations
+    "SCP-7000 (The Heretic) (SCP Foundation)", // Powerful entity
+    "SCP-040 (Evolution's Child) (SCP Foundation)", // Child who can manipulate biology
+    "SCP-131 (The Little Eyepods) (SCP Foundation)", // Harmless, but could be collateral
+    "SCP-2203 (The Valentine) (SCP Foundation)", // Object, but causes interactions
+    "SCP-2241 (The Traumatized High Schooler) (SCP Foundation)", // Human with powers
+    "SCP-2256 (The Event Horizon) (SCP Foundation)", // Non-physical, potentially fight effects
+    "SCP-2403 (The Dreadnought) (SCP Foundation)", // Structure, maybe fight its defenses/inhabitants
+    "SCP-261 (Pan-Dimensional Vending Machine) (SCP Foundation)", // Object, provides stuff for fights
+    "SCP-2747 (As Above, So Below) (SCP Foundation)", // Anti-narrative, very meta
+    "SCP-2845 (The Deer) (SCP Foundation)", // Powerful entity
+    "SCP-3008 (A Perfectly Normal, Regular Old IKEA) (SCP Foundation)", // Environment + hostile inhabitants
+    "SCP-3034 (The Counting Station) (SCP Foundation)", // Concept/Location, could fight manifestations
+    "SCP-3700 (Tides of War) (SCP Foundation)", // Environmental/Entity threat
+    "SCP-4999 (Something Something Darkle) (SCP Foundation)", // Appears at end of life, peaceful? Maybe fight something else there
+    "SCP-507 (Interdimensional Jumper) (SCP Foundation)", // Human anomaly, gets into trouble
+    "SCP-6001 (Avalon) (SCP Foundation)", // Utopia, could fight someone trying to enter/destroy it
+    "SCP-6500 (Meditations on a Dying World) (SCP Foundation)", // Vast concept, maybe fight fragments/manifestations
+    "SCP-8000 (The Last Ride of the Day) (SCP Foundation)", // New SCP-8000 proposal needed as this number is free
+    "SCP-9999 (The Shadow Archetype) (SCP Foundation)", // Example placeholder for a powerful SCP-9000+
 ];
