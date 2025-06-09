@@ -47,13 +47,14 @@ async function generateFightScene() {
     outputDiv.innerHTML = "<p>Generating epic fight scene...</p>";
 
     try {
-        const prompt = `Write an epic, action-packed fight scene between ${char1} and ${char2}. Describe their abilities being used and how they clash. Focus on the action and a clear winner or conclusion. Keep it reasonably concise, like a few paragraphs.`;
+        // Modified prompt to request violent, eventful, and long fight scene
+        const prompt = `Write a very long, extremely violent, and eventful fight scene between ${char1} and ${char2}. Describe their most powerful abilities being used in brutal detail. Focus on the intense action, devastating blows, environmental destruction, and a clear, possibly gruesome, winner or conclusion. Make it feel like a climactic battle, spanning several paragraphs.`;
 
         const completion = await websim.chat.completions.create({
             messages: [
                 {
                     role: "system",
-                    content: "You are a creative writer specializing in crossover fantasy/sci-fi fight scenes. Write engaging and dynamic battles between disparate characters.",
+                    content: "You are a creative writer specializing in over-the-top, violent, and action-packed crossover fantasy/sci-fi fight scenes. Write incredibly engaging and dynamic battles between disparate characters, focusing on high stakes and visceral detail.",
                 },
                 {
                     role: "user",
