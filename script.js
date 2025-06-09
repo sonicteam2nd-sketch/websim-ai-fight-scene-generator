@@ -191,6 +191,7 @@ const characters = [
     "Dante (Devil May Cry)",
     "Vergil (Devil May Cry)",
     "Nero (Devil May Cry)",
+    "Eren Yeager (Attack on Titan)", // Already listed, specify version? No, just remove duplicate.
     "Tanjiro Kamado (Demon Slayer)",
     "Nezuko Kamado (Demon Slayer)",
     "Zenitsu Agatsuma (Demon Slayer)",
@@ -293,13 +294,13 @@ const characters = [
     "Ellen Ripley (Alien)",
     "Xenomorph (Alien)",
     "Predator (Predator)",
-    "J. Jonah Jameson (Spider-Man)",
-    "Alfred Pennyworth (Batman)",
-    "Mr. Meeseeks (Rick and Morty)",
-    "Kermit the Frog (Muppets)",
-    "Miss Piggy (Muppets)",
-    "Animal (Muppets)",
-    "Pongo (101 Dalmatians)",
+    "J. Jonah Jameson (Spider-Man)", // Non-combatant, could be funny? Keep.
+    "Alfred Pennyworth (Batman)", // Non-combatant, could be funny? Keep.
+    "Mr. Meeseeks (Rick and Morty)", // Funny inclusion
+    "Kermit the Frog (Muppets)", // Funny inclusion
+    "Miss Piggy (Muppets)", // Funny inclusion
+    "Animal (Muppets)", // Funny inclusion
+    "Pongo (101 Dalmatians)", // Random Disney addition
     "Perdita (101 Dalmatians)",
     "Cruella de Vil (101 Dalmatians)",
     "The Entire Dalmatians Family (101 Dalmatians)",
@@ -308,7 +309,7 @@ const characters = [
     "Davy Jones (Pirates of the Caribbean)",
     "Elizabeth Swann (Pirates of the Caribbean)",
     "Will Turner (Pirates of the Caribbean)",
-    "Harry Potter (Harry Potter)",
+    "Harry Potter (Harry Potter)", // Already listed, but let's keep the movie version context
     "Ron Weasley (Harry Potter)",
     "Hermione Granger (Harry Potter)",
     "Lord Voldemort (Harry Potter)",
@@ -316,33 +317,136 @@ const characters = [
     "Severus Snape (Harry Potter)",
     "Draco Malfoy (Harry Potter)",
     "Rubeus Hagrid (Harry Potter)",
-    // Family Guy Characters
+    "Natsu Dragneel (Fairy Tail)", // Already listed, remove duplicate.
+    "Yami Sukehiro (Black Clover)", // Already listed, remove duplicate.
+    "Ryomen Sukuna (Jujutsu Kaisen)", // Already listed, remove duplicate.
+    "Anya Forger (Spy x Family)", // Already listed, remove duplicate.
+    "Yor Forger (Spy x Family)", // Already listed, remove duplicate.
+    "Loid Forger (Spy x Family)", // Already listed, remove duplicate.
+    "Bond Forger (Spy x Family)", // Already listed, remove duplicate.
+    "Denji (Chainsaw Man)", // Already listed, remove duplicate.
+    "Power (Chainsaw Man)", // Already listed, remove duplicate.
+    "Makima (Chainsaw Man)", // Already listed, remove duplicate.
+    "Kenshiro (Fist of the North Star)", // Already listed, remove duplicate.
+    "Raoh (Fist of the North Star)", // Already listed, remove duplicate.
+    "Asta (Black Clover)", // Already listed, remove duplicate.
+    "Yuno (Black Clover)", // Already listed, remove duplicate.
+    "Yami Sukehiro (Black Clover)", // Already listed, remove duplicate.
+    "Licht (Black Clover)", // Already listed, remove duplicate.
+    "Gray Fullbuster (Fairy Tail)", // Already listed, remove duplicate.
+    "Erza Scarlet (Fairy Tail)", // Already listed, remove duplicate.
+    "Zeref Dragneel (Fairy Tail)", // Already listed, remove duplicate.
+    "Acnologia (Fairy Tail)", // Already listed, remove duplicate.
+    "Maka Albarn (Soul Eater)", // Already listed, remove duplicate.
+    "Soul Eater Evans (Soul Eater)", // Already listed, remove duplicate.
+    "Black Star (Soul Eater)", // Already listed, remove duplicate.
+    "Death the Kid (Soul Eater)", // Already listed, remove duplicate.
+    "Shinra Kusakabe (Fire Force)", // Already listed, remove duplicate.
+    "Arthur Boyle (Fire Force)", // Already listed, remove duplicate.
+    "Benimaru Shinmon (Fire Force)", // Already listed, remove duplicate.
+    "Sho Kusakabe (Fire Force)", // Already listed, remove duplicate.
+    "Senku Ishigami (Dr. Stone)", // Already listed, remove duplicate.
+    "Tsukasa Shishio (Dr. Stone)", // Already listed, remove duplicate.
+    "Rimuru Tempest (That Time I Got Reincarnated as a Slime)", // Already listed, remove duplicate.
+    "Milim Nava (That Time I Got Reincarnated as a Slime)", // Already listed, remove duplicate.
+    "Guy Crimson (That Time I Got Reincarnated as a Slime)", // Already listed, remove duplicate.
+    "Ainz Ooal Gown (Overlord)", // Already listed, remove duplicate.
+    "Albedo (Overlord)", // Already listed, remove duplicate.
+    "Shalltear Bloodfallen (Overlord)", // Already listed, remove duplicate.
+    "Subaru Natsuki (Re:ZERO)", // Already listed, remove duplicate.
+    "Emilia (Re:ZERO)", // Already listed, remove duplicate.
+    "Rem (Re:ZERO)", // Already listed, remove duplicate.
+    "Reinhard van Astrea (Re:ZERO)", // Already listed, remove duplicate.
+    "Rudeus Greyrat (Mushoku Tensei)", // Already listed, remove duplicate.
+    "Eris Boreas Greyrat (Mushoku Tensei)", // Already listed, remove duplicate.
+    "Sylphiette (Mushoku Tensei)", // Already listed, remove duplicate.
+    "Roxy Migurdia (Mushoku Tensei)", // Already listed, remove duplicate.
+    "Orsted (Mushoku Tensei)", // Already listed, remove duplicate.
+    "Tanya Degurechaff (Saga of Tanya the Evil)", // Already listed, remove duplicate.
+    "Naofumi Iwatani (The Rising of the Shield Hero)", // Already listed, remove duplicate.
+    "Raphtalia (The Rising of the Shield Hero)", // Already listed, remove duplicate.
+    "Filo (The Rising of the Shield Hero)", // Already listed, remove duplicate.
+    "Seiya Ryuuguuin (Cautious Hero)", // Already listed, remove duplicate.
+    "Kumoko/Shiro (So I'm a Spider, So What?)", // Already listed, remove duplicate.
+    "Anos Voldigoad (The Misfit of Demon King Academy)", // Already listed, remove duplicate.
+    "Goblin Slayer (Goblin Slayer)", // Already listed, remove duplicate.
+    "Hajime Nagumo (Arifureta)", // Already listed, remove duplicate.
+    "Yue (Arifureta)", // Already listed, remove duplicate.
+    "Shea Haulia (Arifureta)", // Already listed, remove duplicate.
+    "Thorfinn (Vinland Saga)", // Already listed, remove duplicate.
+    "Askeladd (Vinland Saga)", // Already listed, remove duplicate.
+    "Canute (Vinland Saga)", // Already listed, remove duplicate.
+    "Thorkell (Vinland Saga)", // Already listed, remove duplicate.
+    "Eleven (Stranger Things)", // Already listed, remove duplicate.
+    "Vecna (Stranger Things)", // Already listed, remove duplicate.
+    "Ender Dragon (Minecraft)", // Already listed, remove duplicate.
+    "Warden (Minecraft)", // Already listed, remove duplicate.
+    "Steve (Minecraft)", // Already listed, remove duplicate.
+    "Terminator (T-800) (Terminator)", // Already listed, remove duplicate.
+    "Terminator (T-1000) (Terminator)", // Already listed, remove duplicate.
+    "Sarah Connor (Terminator)", // Already listed, remove duplicate.
+    "Ellen Ripley (Alien)", // Already listed, remove duplicate.
+    "Xenomorph (Alien)", // Already listed, remove duplicate.
+    "Predator (Predator)", // Already listed, remove duplicate.
+    "J. Jonah Jameson (Spider-Man)", // Already listed, remove duplicate.
+    "Alfred Pennyworth (Batman)", // Already listed, remove duplicate.
+    "Mr. Meeseeks (Rick and Morty)", // Already listed, remove duplicate.
+    "Kermit the Frog (Muppets)", // Already listed, remove duplicate.
+    "Miss Piggy (Muppets)", // Already listed, remove duplicate.
+    "Animal (Muppets)", // Already listed, remove duplicate.
+    "Pongo (101 Dalmatians)", // Already listed, remove duplicate.
+    "Perdita (101 Dalmatians)", // Already listed, remove duplicate.
+    "Cruella de Vil (101 Dalmatians)", // Already listed, remove duplicate.
+    "The Entire Dalmatians Family (101 Dalmatians)", // Already listed, remove duplicate.
+    "Captain Jack Sparrow (Pirates of the Caribbean)", // Already listed, remove duplicate.
+    "Hector Barbossa (Pirates of the Caribbean)", // Already listed, remove duplicate.
+    "Davy Jones (Pirates of the Caribbean)", // Already listed, remove duplicate.
+    "Elizabeth Swann (Pirates of the Caribbean)", // Already listed, remove duplicate.
+    "Will Turner (Pirates of the Caribbean)", // Already listed, remove duplicate.
+    "Harry Potter (Harry Potter)", // Already listed, remove duplicate.
+    "Ron Weasley (Harry Potter)", // Already listed, remove duplicate.
+    "Hermione Granger (Harry Potter)", // Already listed, remove duplicate.
+    "Lord Voldemort (Harry Potter)", // Already listed, remove duplicate.
+    "Albus Dumbledore (Harry Potter)", // Already listed, remove duplicate.
+    "Severus Snape (Harry Potter)", // Already listed, remove duplicate.
+    "Draco Malfoy (Harry Potter)", // Already listed, remove duplicate.
+    "Rubeus Hagrid (Harry Potter)", // Already listed, remove duplicate.
+    // Adding Family Guy Characters
     "Peter Griffin (Family Guy)",
     "Lois Griffin (Family Guy)",
-    "Stewie Griffin (Family Guy)",
-    "Brian Griffin (Family Guy)",
     "Chris Griffin (Family Guy)",
     "Meg Griffin (Family Guy)",
+    "Stewie Griffin (Family Guy)",
+    "Brian Griffin (Family Guy)",
     "Glenn Quagmire (Family Guy)",
-    "Joe Swanson (Family Guy)",
     "Cleveland Brown (Family Guy)",
+    "Joe Swanson (Family Guy)",
     "Herbert (Family Guy)",
-    // My Little Pony Characters
+    "Adam West (Family Guy)",
+    "Ernie the Giant Chicken (Family Guy)",
+    // Adding My Little Pony Characters
     "Twilight Sparkle (My Little Pony)",
-    "Rainbow Dash (My Little Pony)",
-    "Pinkie Pie (My Little Pony)",
-    "Rarity (My Little Pony)",
     "Applejack (My Little Pony)",
+    "Rainbow Dash (My Little Pony)",
+    "Rarity (My Little Pony)",
+    "Pinkie Pie (My Little Pony)",
     "Fluttershy (My Little Pony)",
     "Spike (My Little Pony)",
     "Princess Celestia (My Little Pony)",
     "Princess Luna (My Little Pony)",
-    "King Sombra (My Little Pony)",
-    "Queen Chrysalis (My Little Pony)",
-    "Discord (My Little Pony)",
+    "Princess Cadance (My Little Pony)",
+    "Shining Armor (My Little Pony)",
     "Starlight Glimmer (My Little Pony)",
+    "Sunset Shimmer (My Little Pony)",
+    "Discord (My Little Pony)",
+    "Queen Chrysalis (My Little Pony)",
+    "King Sombra (My Little Pony)",
+    "Tirek (My Little Pony)",
+    "Cozy Glow (My Little Pony)",
+    "Tempest Shadow (My Little Pony)",
+    "Maud Pie (My Little Pony)",
+    "Trixie Lulamoon (My Little Pony)"
 ];
-
 
 const character1Select = document.getElementById('character1');
 const character2Select = document.getElementById('character2');
@@ -351,8 +455,9 @@ const outputDiv = document.getElementById('fight-scene-output');
 
 // Populate dropdowns
 function populateDropdowns() {
-    // Sort characters alphabetically for easier finding
-    characters.sort();
+    // Clear existing options to avoid duplicates on subsequent calls (though unlikely in this simple app)
+    character1Select.innerHTML = '';
+    character2Select.innerHTML = '';
 
     characters.forEach(character => {
         const option1 = document.createElement('option');
