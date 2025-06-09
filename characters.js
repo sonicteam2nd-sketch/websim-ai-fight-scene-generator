@@ -377,5 +377,26 @@ export const characters = [
     "Bill (Left 4 Dead)",
     "Zoey (Left 4 Dead)",
     "Louis (Left 4 Dead)",
-    "Francis (Left 4 Dead)"
+    "Francis (Left 4 Dead)",
+    // SCP Characters
+    "SCP-049 (The Plague Doctor) (SCP Foundation)",
+    "SCP-096 (The Shy Guy) (SCP Foundation)",
+    "SCP-173 (The Sculpture) (SCP Foundation)",
+    "SCP-682 (The Hard-to-Destroy Reptile) (SCP Foundation)",
+    "SCP-079 (The Old AI) (SCP Foundation)",
+    "SCP-035 (The Possessive Mask) (SCP Foundation)",
+    "SCP-106 (The Old Man) (SCP Foundation)",
+    "Dr. Bright (SCP Foundation)",
+    "Dr. Clef (SCP Foundation)",
+    "Dr. Kondraki (SCP Foundation)",
+    "Agent Kaiman (SCP Foundation)",
+    "Agent Strelnikov (SCP Foundation)",
+    "Chaos Insurgency Operative (SCP Foundation)",
+    "Marshall, Carter & Dark Ltd. Representative (SCP Foundation)",
+    "Are We Cool Yet? Artist (SCP Foundation)",
+    "Gamers Against Weed Member (SCP Foundation)",
+    "The Serpent's Hand Member (SCP Foundation)",
+    "Church of the Broken God Follower (SCP Foundation)",
+    "Fifth Church Follower (SCP Foundation)",
+    "Anderson Robotics Unit (SCP Foundation)"
 ];
