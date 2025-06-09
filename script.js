@@ -1,22 +1,23 @@
 import { characters } from './characters.js';
 
+// --- DOM Elements ---
 const character1Select = document.getElementById('character1');
 const character2Select = document.getElementById('character2');
 const generateButton = document.getElementById('generate-button');
 const outputDiv = document.getElementById('fight-scene-output');
 
-// Preference elements
+// --- Preference Elements ---
 const includeDialogueCheckbox = document.getElementById('include-dialogue');
 const violenceLevelSlider = document.getElementById('violence-level');
 const violenceValueSpan = document.getElementById('violence-value');
 const lengthSlider = document.getElementById('length-slider');
 const lengthValueSpan = document.getElementById('length-value');
 
-// Map slider values to text
+// --- Constants ---
 const violenceLabels = ["Mild", "Moderate", "Intense", "Extreme", "Brutal"];
 const lengthLabels = ["Short", "Medium", "Long", "Very Long", "Marathon"];
 
-// Update slider value displays
+// --- Event Listeners for Preferences ---
 violenceLevelSlider.addEventListener('input', () => {
     violenceValueSpan.textContent = violenceLabels[violenceLevelSlider.value - 1];
 });
@@ -25,9 +26,11 @@ lengthSlider.addEventListener('input', () => {
     lengthValueSpan.textContent = lengthLabels[lengthSlider.value - 1];
 });
 
-// Populate dropdowns
+// --- Functions ---
+
+// Populate dropdowns with characters
 function populateDropdowns() {
-    // Clear existing options to avoid duplicates on subsequent calls (though unlikely in this simple app)
+    // Clear existing options
     character1Select.innerHTML = '';
     character2Select.innerHTML = '';
 
@@ -43,7 +46,7 @@ function populateDropdowns() {
         character2Select.appendChild(option2);
     });
 
-    // Set initial values (optional)
+    // Set initial values
     character1Select.value = "Goku (Dragon Ball)";
     character2Select.value = "Superman (DC)";
 
@@ -52,7 +55,7 @@ function populateDropdowns() {
     lengthValueSpan.textContent = lengthLabels[lengthSlider.value - 1];
 }
 
-// Generate fight scene
+// Generate fight scene using AI
 async function generateFightScene() {
     const char1 = character1Select.value;
     const char2 = character2Select.value;
@@ -71,6 +74,7 @@ async function generateFightScene() {
         return;
     }
 
+    // Disable button and show loading message
     generateButton.disabled = true;
     outputDiv.innerHTML = "<p>Generating epic fight scene...</p>";
 
@@ -108,6 +112,7 @@ async function generateFightScene() {
         // Add instruction to include a winner
         prompt += ` Conclude the scene with a clear winner stated explicitly.`;
 
+        // Call AI API
         const completion = await websim.chat.completions.create({
             messages: [
                 {
@@ -128,12 +133,15 @@ async function generateFightScene() {
         console.error("Error generating fight scene:", error);
         outputDiv.innerHTML = "<p>Error generating fight scene. Please try again.</p>";
     } finally {
+        // Re-enable button
         generateButton.disabled = false;
     }
 }
 
-// Event listener
+// --- Initial Setup ---
+
+// Event listener for the generate button
 generateButton.addEventListener('click', generateFightScene);
 
-// Initial population
+// Populate dropdowns when the page loads
 populateDropdowns();
