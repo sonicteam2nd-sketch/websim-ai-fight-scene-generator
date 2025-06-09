@@ -14,7 +14,7 @@ const lengthSlider = document.getElementById('length-slider');
 const lengthValueSpan = document.getElementById('length-value');
 
 // --- Constants ---
-const violenceLabels = ["Mild", "Moderate", "Intense", "Extreme", "Brutal"];
+const violenceLabels = ["Mild", "Moderate", "Intense", "Extreme", "Brutal", "OH GREAT HEAVENS"];
 const lengthLabels = ["Short", "Medium", "Long", "Very Long", "Marathon"];
 
 // --- Event Listeners for Preferences ---
@@ -84,7 +84,13 @@ async function generateFightScene() {
 
         // Add violence level detail
         const violenceDescription = violenceLabels[violenceLevel - 1].toLowerCase();
-        prompt += ` The violence level should be ${violenceDescription}. Describe abilities and impacts with detail appropriate for this level.`;
+        prompt += ` The violence level should be ${violenceDescription}.`;
+        // Add specific instruction for the highest level
+        if (violenceLevel === 6) {
+             prompt += ` Do not hold back on describing the violence, injuries, and environmental destruction. Push the intensity to the absolute limit. Describe devastating and gruesome impacts.`;
+        } else {
+            prompt += ` Describe abilities and impacts with detail appropriate for this level.`;
+        }
 
         // Add length detail
         const lengthDescription = lengthLabels[lengthLevel - 1].toLowerCase();
