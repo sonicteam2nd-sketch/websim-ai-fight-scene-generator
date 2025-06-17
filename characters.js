@@ -444,22 +444,6 @@ export const characters = [
     "SCP-5999 (This is Fine) (SCP Foundation)", // Complex, maybe fight the manifestation?
     "SCP-6000 (The Serpent, the Moose, and the Wanderer's Library) (SCP Foundation)", // Vast concept, maybe fight manifestations
     "SCP-7000 (The Heretic) (SCP Foundation)", // Powerful entity
-    "SCP-040 (Evolution's Child) (SCP Foundation)", // Child who can manipulate biology
-    "SCP-131 (The Little Eyepods) (SCP Foundation)", // Harmless, but could be collateral
-    "SCP-2203 (The Valentine) (SCP Foundation)", // Object, but causes interactions
-    "SCP-2241 (The Traumatized High Schooler) (SCP Foundation)", // Human with powers
-    "SCP-2256 (The Event Horizon) (SCP Foundation)", // Non-physical, potentially fight effects
-    "SCP-2403 (The Dreadnought) (SCP Foundation)", // Structure, maybe fight its defenses/inhabitants
-    "SCP-261 (Pan-Dimensional Vending Machine) (SCP Foundation)", // Object, provides stuff for fights
-    "SCP-2747 (As Above, So Below) (SCP Foundation)", // Anti-narrative, very meta
-    "SCP-2845 (The Deer) (SCP Foundation)", // Powerful entity
-    "SCP-3008 (A Perfectly Normal, Regular Old IKEA) (SCP Foundation)", // Environment + hostile inhabitants
-    "SCP-3034 (The Counting Station) (SCP Foundation)", // Concept/Location, could fight manifestations
-    "SCP-3700 (Tides of War) (SCP Foundation)", // Environmental/Entity threat
-    "SCP-4999 (Something Something Darkle) (SCP Foundation)", // Appears at end of life, peaceful? Maybe fight something else there
-    "SCP-507 (Interdimensional Jumper) (SCP Foundation)", // Human anomaly, gets into trouble
-    "SCP-6001 (Avalon) (SCP Foundation)", // Utopia, could fight someone trying to enter/destroy it
-    "SCP-6500 (Meditations on a Dying World) (SCP Foundation)", // Vast concept, maybe fight fragments/manifestations
     "SCP-8000 (The Last Ride of the Day) (SCP Foundation)", // New SCP-8000 proposal needed as this number is free
     "SCP-9999 (The Shadow Archetype) (SCP Foundation)", // Example placeholder for a powerful SCP-9000+
     // Indie Horror Game Characters
@@ -543,4 +527,1029 @@ export const characters = [
     "Lucky (Dark Deception)", // Enemy type
     "Joy Joy Gang (Dark Deception)", // Enemy group
     "Malak (Dark Deception)", // Boss
+    // Undertale/Deltarune
+    "Frisk (Undertale)",
+    "Chara (Undertale)",
+    "Toriel (Undertale)",
+    "Papyrus (Undertale)",
+    "Undyne (Undertale)",
+    "Alphys (Undertale)",
+    "Mettaton (Undertale)",
+    "Asgore Dreemurr (Undertale)",
+    "Asriel Dreemurr (Undertale)",
+    "Kris (Deltarune)",
+    "Susie (Deltarune)",
+    "Ralsei (Deltarune)",
+    "Lancer (Deltarune)",
+    "Queen (Deltarune)",
+    "Spamton G. Spamton (Deltarune)",
+    // Cult Classic/B-Movie Characters
+    "Ash Williams (Evil Dead)", // Already there, keeping for consistency in section
+    "Elvira, Mistress of the Dark (Elvira)",
+    "Pumpkinhead (Pumpkinhead)",
+    "Tall Man (Phantasm)",
+    "The Leprechaun (Leprechaun)",
+    "Critter (Critters)",
+    "Gremlins (Gremlins)",
+    "Killer Klowns from Outer Space (Killer Klowns from Outer Space)",
+    "Bubba Ho-Tep (Bubba Ho-Tep)",
+    "Maniac Cop (Maniac Cop)",
+    "The Blob (The Blob)",
+    "Audrey II (Little Shop of Horrors)",
+    "Frankenstein's Monster (Frankenstein)",
+    "Dracula (Dracula)",
+    "The Wolf Man (The Wolf Man)",
+    "The Mummy (The Mummy)",
+    "Creature from the Black Lagoon (Creature from the Black Lagoon)",
+    "Invisible Man (Invisible Man)",
+    "Bride of Frankenstein (Bride of Frankenstein)",
+    "Leatherface (Texas Chain Saw Massacre)", // Already there
+    "Pinhead (Hellraiser)", // Already there
+    "Chucky (Child's Play)", // Already there
+    // Horror Game Protagonists (who fight back)
+    "Leon S. Kennedy (Resident Evil)",
+    "Chris Redfield (Resident Evil)",
+    "Jill Valentine (Resident Evil)",
+    "Claire Redfield (Resident Evil)",
+    "Ethan Winters (Resident Evil)",
+    "Rose Winters (Resident Evil)",
+    "Alice (Resident Evil movies)",
+    "James Sunderland (Silent Hill 2)",
+    "Heather Mason (Silent Hill 3)",
+    "Henry Townshend (Silent Hill 4)",
+    "Doom Slayer (Doom)", // Already there, keeping for consistency in section
+    "Master Chief (Halo)", // Already there, but a sci-fi hero who fights "horror"
+    "Anya (Wolfenstein)", // Not a protagonist, but fights Nazis and supernatural horrors
+    "B.J. Blazkowicz (Wolfenstein)",
+    "Gordon Freeman (Half-Life)", // Already there, but fights alien horrors
+    "Isaac Clarke (Dead Space)", // Already there
+    "Sebastian Castellanos (The Evil Within)", // Already there
+    "The Protagonist (Fear & Hunger)",
+    "D'arce (Fear & Hunger)",
+    "Cahara (Fear & Hunger)",
+    "Enki (Fear & Hunger)",
+    "Moonless (Fear & Hunger)",
+    "Olivia (Fear & Hunger)",
+    "Marina (Fear & Hunger)",
+    "Levi (Fear & Hunger)",
+    "Abella (Fear & Hunger)",
+    "Marcoh (Fear & Hunger)",
+    "Karin (Fear & Hunger)",
+    "Samarie (Fear & Hunger)",
+    "Pav (Fear & Hunger)",
+    "Caligura (Fear & Hunger)",
+    "August (Fear & Hunger)",
+    "Tanaka (Fear & Hunger)",
+    "Per'kele (Fear & Hunger)",
+    // Cult of the Lamb characters (more)
+    "Leshy (Cult of the Lamb)",
+    "Heket (Cult of the Lamb)",
+    "Kallamar (Cult of the Lamb)",
+    "Shamura (Cult of the Lamb)",
+    "The One Who Waits (Cult of the Lamb)",
+    "Narinder (Cult of the Lamb)",
+    "Baal (Cult of the Lamb)",
+    "Aym (Cult of the Lamb)",
+    // Popular cartoon characters (non-Family Guy, non-Spongebob, non-MLP, non-Gravity Falls)
+    "Finn the Human (Adventure Time)",
+    "Jake the Dog (Adventure Time)",
+    "Ice King (Adventure Time)",
+    "Marceline the Vampire Queen (Adventure Time)",
+    "Princess Bubblegum (Adventure Time)",
+    "Gumball Watterson (The Amazing World of Gumball)",
+    "Darwin Watterson (The Amazing World of Gumball)",
+    "Benson (Regular Show)",
+    "Mordecai (Regular Show)",
+    "Rigby (Regular Show)",
+    "Muscle Man (Regular Show)",
+    "Pops Maellard (Regular Show)",
+    "Rick (Rick and Morty)", // Already there
+    "Morty (Rick and Morty)", // Already there
+    "Steven Universe (Steven Universe)",
+    "Garnet (Steven Universe)",
+    "Amethyst (Steven Universe)",
+    "Pearl (Steven Universe)",
+    "Connie Maheswaran (Steven Universe)",
+    "Peridot (Steven Universe)",
+    "Lapis Lazuli (Steven Universe)",
+    "Yellow Diamond (Steven Universe)",
+    "Blue Diamond (Steven Universe)",
+    "White Diamond (Steven Universe)",
+    "Ben Tennyson (Ben 10)",
+    "Gwen Tennyson (Ben 10)",
+    "Kevin Levin (Ben 10)",
+    "Vilgax (Ben 10)",
+    "Zim (Invader Zim)",
+    "Dib Membrane (Invader Zim)",
+    "Gir (Invader Zim)",
+    "Danny Phantom (Danny Phantom)",
+    "Sam Manson (Danny Phantom)",
+    "Tucker Foley (Danny Phantom)",
+    "Vlad Plasmius (Danny Phantom)",
+    "Kim Possible (Kim Possible)",
+    "Ron Stoppable (Kim Possible)",
+    "Dr. Drakken (Kim Possible)",
+    "Shego (Kim Possible)",
+    "Scooby-Doo (Scooby-Doo)",
+    "Shaggy Rogers (Scooby-Doo)",
+    "Fred Jones (Scooby-Doo)",
+    "Daphne Blake (Scooby-Doo)",
+    "Velma Dinkley (Scooby-Doo)",
+    "Courage (Courage the Cowardly Dog)",
+    "Eustace Bagge (Courage the Cowardly Dog)",
+    "Muriel Bagge (Courage the Cowardly Dog)",
+    "Dexter (Dexter's Laboratory)",
+    "Dee Dee (Dexter's Laboratory)",
+    "Mandark (Dexter's Laboratory)",
+    "Johnny Bravo (Johnny Bravo)",
+    "Powerpuff Girls (Blossom) (Powerpuff Girls)",
+    "Powerpuff Girls (Bubbles) (Powerpuff Girls)",
+    "Powerpuff Girls (Buttercup) (Powerpuff Girls)",
+    "Mojo Jojo (Powerpuff Girls)",
+    "Him (Powerpuff Girls)",
+    "Samurai Jack (Samurai Jack)",
+    "Aku (Samurai Jack)",
+    "Grim (The Grim Adventures of Billy & Mandy)",
+    "Billy (The Grim Adventures of Billy & Mandy)",
+    "Mandy (The Grim Adventures of Billy & Mandy)",
+    "Ed (Ed, Edd n Eddy)",
+    "Edd (Double D) (Ed, Edd n Eddy)",
+    "Eddy (Ed, Edd n Eddy)",
+    "The Kanker Sisters (Ed, Edd n Eddy)",
+    "Robotboy (Robotboy)",
+    "Tommy Turnbull (Robotboy)",
+    "Professor Moshimo (Robotboy)",
+    "Dr. Kamikazi (Robotboy)",
+    "Protoboy (Robotboy)",
+    // More Video Game Characters
+    "Geralt of Rivia (The Witcher)", // Already there
+    "Ciri (The Witcher)", // Already there
+    "Triss Merigold (The Witcher)", // Already there
+    "Yennefer of Vengerberg (The Witcher)", // Already there
+    "Aloy (Horizon)", // Already there
+    "Ezio Auditore (Assassin's Creed)", // Already there
+    "Ratonhnhaké:ton (Connor) (Assassin's Creed)",
+    "Edward Kenway (Assassin's Creed)",
+    "Altaïr Ibn-La'Ahad (Assassin's Creed)",
+    "Alexios (Assassin's Creed)",
+    "Kassandra (Assassin's Creed)",
+    "Bayek of Siwa (Assassin's Creed)",
+    "Eivor Varinsdottir (Assassin's Creed)",
+    "Marcus Holloway (Watch Dogs 2)",
+    "Aiden Pearce (Watch Dogs)",
+    "Clara Lille (Watch Dogs)",
+    "Wrench (Watch Dogs 2)",
+    "Lara Croft (Tomb Raider)", // Already there
+    "Nathan Drake (Uncharted)", // Already there
+    "Chloe Frazer (Uncharted)",
+    "Nadine Ross (Uncharted)",
+    "Solid Snake (Metal Gear Solid)", // Already there
+    "Big Boss (Metal Gear)", // Already there
+    "Raiden (Metal Gear Rising)", // Already there
+    "Jetstream Sam (Metal Gear Rising)", // Already there
+    "Senator Armstrong (Metal Gear Rising)", // Already there
+    "Master Chief (Halo)", // Already there
+    "Arbiter (Halo)", // Already there
+    "Cortana (Halo)", // Can be a combatant via constructs/AI
+    "Doomguy/Doom Slayer (Doom)", // Already there
+    "Arthur Morgan (Red Dead Redemption 2)", // Already there
+    "John Marston (Red Dead Redemption)",
+    "Sadie Adler (Red Dead Redemption 2)",
+    "Charles Smith (Red Dead Redemption 2)",
+    "Dutch van der Linde (Red Dead Redemption 2)",
+    "Micah Bell (Red Dead Redemption 2)",
+    "Jinx (League of Legends)", // Already there
+    "Vi (League of Legends)", // Already there
+    "Caitlyn (League of Legends)",
+    "Ekko (League of Legends)",
+    "Draven (League of Legends)",
+    "Sett (League of Legends)",
+    "Warwick (League of Legends)",
+    "Urgot (League of Legends)",
+    "Garen (League of Legends)",
+    "Darius (League of Legends)",
+    "Lux (League of Legends)",
+    "Ezreal (League of Legends)",
+    "Ahri (League of Legends)",
+    "Yasuo (League of Legends)",
+    "Yone (League of Legends)",
+    "Zoe (League of Legends)",
+    "Tracer (Overwatch)", // Already there
+    "Genji (Overwatch)", // Already there
+    "Winston (Overwatch)",
+    "Reinhardt (Overwatch)",
+    "Mercy (Overwatch)",
+    "Soldier: 76 (Overwatch)",
+    "Pharah (Overwatch)",
+    "Reaper (Overwatch)",
+    "Sombra (Overwatch)",
+    "D.Va (Overwatch)",
+    "Roadhog (Overwatch)",
+    "Junkrat (Overwatch)",
+    "Ana (Overwatch)",
+    "Bastion (Overwatch)",
+    "Hanzo (Overwatch)",
+    "McCree (Overwatch)",
+    "Zenyatta (Overwatch)",
+    "Symmetra (Overwatch)",
+    "Sigma (Overwatch)",
+    "Orisa (Overwatch)",
+    "Echo (Overwatch)",
+    "Sojourn (Overwatch)",
+    "Kiriko (Overwatch)",
+    "Ramattra (Overwatch)",
+    "Lifehacker (Overwatch)",
+    "Illari (Overwatch)",
+    "Mauga (Overwatch)",
+    "Venture (Overwatch)",
+    "Commander Shepard (Mass Effect)", // Already there
+    "Garrus Vakarian (Mass Effect)",
+    "Liara T'Soni (Mass Effect)",
+    "Tali'Zorah (Mass Effect)",
+    "Urdnot Wrex (Mass Effect)",
+    "Mordin Solus (Mass Effect)",
+    "Jack (Mass Effect)",
+    "Miranda Lawson (Mass Effect)",
+    "Grunt (Mass Effect)",
+    "Legion (Mass Effect)",
+    "Thane Krios (Mass Effect)",
+    "Javik (Mass Effect)",
+    "Sovereign (Mass Effect)",
+    "Harbinger (Mass Effect)",
+    "The Illusive Man (Mass Effect)",
+    "Agent 47 (Hitman)", // Already there
+    "Eren Yeager (Attack on Titan)", // Already there
+    "Mikasa Ackerman (Attack on Titan)", // Already there
+    "Armin Arlert (Attack on Titan)", // Already there
+    "Levi Ackerman (Attack on Titan)", // Already there
+    "Zeke Yeager (Attack on Titan)", // Already there
+    "Reiner Braun (Attack on Titan)", // Already there
+    "Erwin Smith (Attack on Titan)",
+    "Annie Leonhart (Attack on Titan)",
+    "Bertholdt Hoover (Attack on Titan)",
+    "Pieck Finger (Attack on Titan)",
+    "Porco Galliard (Attack on Titan)",
+    "Luffy (One Piece)", // Already there
+    "Roronoa Zoro (One Piece)", // Already there
+    "Vinsmoke Sanji (One Piece)", // Already there
+    "Shanks (One Piece)", // Already there
+    "Blackbeard (Marshall D. Teach) (One Piece)", // Already there
+    "Akainu (One Piece)", // Already there
+    "Kizaru (One Piece)", // Already there
+    "Aokiji (One Piece)", // Already there
+    "Nami (One Piece)",
+    "Usopp (One Piece)",
+    "Tony Tony Chopper (One Piece)",
+    "Nico Robin (One Piece)",
+    "Franky (One Piece)",
+    "Brook (One Piece)",
+    "Jinbe (One Piece)",
+    "Monkey D. Garp (One Piece)",
+    "Sengoku (One Piece)",
+    "Fujitora (One Piece)",
+    "Ryokugyu (One Piece)",
+    "Mihawk (One Piece)",
+    "Big Mom (One Piece)",
+    "Kaido (One Piece)",
+    "Edward Newgate (Whitebeard) (One Piece)",
+    "Trafalgar D. Water Law (One Piece)",
+    "Eustass Kid (One Piece)",
+    "Crocodile (One Piece)",
+    "Donquixote Doflamingo (One Piece)",
+    "Charlotte Katakuri (One Piece)",
+    "Rob Lucci (One Piece)",
+    "Saitama (One Punch Man)", // Already there
+    "Genos (One Punch Man)", // Already there
+    "Garou (One Punch Man)", // Already there
+    "Tatsumaki (One Punch Man)", // Already there
+    "Fubuki (One Punch Man)",
+    "King (One Punch Man)",
+    "Silver Fang (Bang) (One Punch Man)",
+    "Atomic Samurai (One Punch Man)",
+    "Flashy Flash (One Punch Man)",
+    "Metal Bat (One Punch Man)",
+    "Watchdog Man (One Punch Man)",
+    "Puri-Puri Prisoner (One Punch Man)",
+    "Deep Sea King (One Punch Man)",
+    "Lord Boros (One Punch Man)",
+    "Elder Centipede (One Punch Man)",
+    "Guts (Berserk)", // Already there
+    "Griffith (Berserk)", // Already there
+    "Casca (Berserk)",
+    "Zodd (Berserk)",
+    "Skull Knight (Berserk)",
+    "Alucard (Hellsing)", // Already there
+    "Seras Victoria (Hellsing)",
+    "Father Alexander Anderson (Hellsing)",
+    "Incognito (Hellsing)",
+    "The Major (Hellsing)",
+    "Gabriel Van Helsing (Van Helsing)", // Already there
+    "Vash the Stampede (Trigun)", // Already there
+    "Nicolas D. Wolfwood (Trigun)", // Already there
+    "Knives Millions (Trigun)",
+    "Legato Bluesummers (Trigun)",
+    "Spike Spiegel (Cowboy Bebop)", // Already there
+    "Jet Black (Cowboy Bebop)",
+    "Faye Valentine (Cowboy Bebop)",
+    "Ein (Cowboy Bebop)",
+    "Vicious (Cowboy Bebop)",
+    "Edward Elric (Fullmetal Alchemist)", // Already there
+    "Alphonse Elric (Fullmetal Alchemist)", // Already there
+    "Roy Mustang (Fullmetal Alchemist)", // Already there
+    "Father (Fullmetal Alchemist)", // Already there
+    "Riza Hawkeye (Fullmetal Alchemist)",
+    "Scar (Fullmetal Alchemist)",
+    "King Bradley (Wrath) (Fullmetal Alchemist)",
+    "Greed (Fullmetal Alchemist)",
+    "Lust (Fullmetal Alchemist)",
+    "Gluttony (Fullmetal Alchemist)",
+    "Envy (Fullmetal Alchemist)",
+    "Sloth (Fullmetal Alchemist)",
+    "Pride (Fullmetal Alchemist)",
+    "SpongeBob SquarePants (SpongeBob)", // Already there
+    "Patrick Star (SpongeBob)", // Already there
+    "Squidward Tentacles (SpongeBob)", // Already there
+    "Eugene H. Krabs (SpongeBob)", // Already there
+    "Plankton (SpongeBob)", // Already there
+    "Sandy Cheeks (SpongeBob)",
+    "Gary the Snail (SpongeBob)",
+    "Mrs. Puff (SpongeBob)",
+    "Flying Dutchman (SpongeBob)",
+    "Mermaid Man (SpongeBob)",
+    "Barnacle Boy (SpongeBob)",
+    "Man Ray (SpongeBob)",
+    "Dirty Bubble (SpongeBob)",
+    "Rick Sanchez (Rick and Morty)", // Already there
+    "Morty Smith (Rick and Morty)", // Already there
+    "Summer Smith (Rick and Morty)",
+    "Beth Smith (Rick and Morty)",
+    "Jerry Smith (Rick and Morty)",
+    "Birdperson (Rick and Morty)",
+    "Squanchy (Rick and Morty)",
+    "Evil Morty (Rick and Morty)",
+    "Unity (Rick and Morty)",
+    "Tiny Rick (Rick and Morty)",
+    "Noob-Noob (Rick and Morty)",
+    "Pickle Rick (Rick and Morty)",
+    "Mr. Poopybutthole (Rick and Morty)",
+    "Fart (Rick and Morty)",
+    "Bill Cipher (Gravity Falls)", // Already there
+    "Dipper Pines (Gravity Falls)", // Already there
+    "Mabel Pines (Gravity Falls)", // Already there
+    "Grunkle Stan (Gravity Falls)",
+    "Soos Ramirez (Gravity Falls)",
+    "Wendy Corduroy (Gravity Falls)",
+    "Robbie Valentino (Gravity Falls)",
+    "Pacifica Northwest (Gravity Falls)",
+    "Gideon Gleeful (Gravity Falls)",
+    "Godzilla (MonsterVerse)", // Already there
+    "King Kong (MonsterVerse)", // Already there
+    "King Ghidorah (MonsterVerse)", // Already there
+    "Mothra (MonsterVerse)", // Already there
+    "Rodan (MonsterVerse)", // Already there
+    "Mechagodzilla (MonsterVerse)", // Already there
+    "Destoroyah (Godzilla)",
+    "SpaceGodzilla (Godzilla)",
+    "Biollante (Godzilla)",
+    "Gigan (Godzilla)",
+    "King Caesar (Godzilla)",
+    "Hedorah (Godzilla)",
+    "Megalon (Godzilla)",
+    "Anguirus (Godzilla)",
+    "Jason Voorhees (Friday the 13th)", // Already there
+    "Freddy Krueger (A Nightmare on Elm Street)", // Already there
+    "Michael Myers (Halloween)", // Already there
+    "Leatherface (Texas Chain Saw Massacre)", // Already there
+    "Pinhead (Hellraiser)", // Already there
+    "Chucky (Child's Play)", // Already there
+    "Ash Williams (Evil Dead)", // Already there
+    "Ghostface (Scream)",
+    "Jigsaw (Saw)",
+    "Carrie White (Carrie)",
+    "Hannibal Lecter (Silence of the Lambs)",
+    "Norman Bates (Psycho)",
+    "Pennywise (It)",
+    "Regan MacNeil (The Exorcist)",
+    "Samara Morgan (The Ring)",
+    "Sadako Yamamura (Ringu)",
+    "Kayako Saeki (Ju-on/The Grudge)",
+    "Candyman (Candyman)",
+    "Babadook (The Babadook)",
+    "Valak (The Conjuring)",
+    "Annabelle (The Conjuring)",
+    "Neo (The Matrix)", // Already there
+    "Agent Smith (The Matrix)", // Already there
+    "Morpheus (The Matrix)",
+    "Trinity (The Matrix)",
+    "The Oracle (The Matrix)",
+    "The Architect (The Matrix)",
+    "Seraph (The Matrix)",
+    "Merovingian (The Matrix)",
+    "Persephone (The Matrix)",
+    "The Twins (The Matrix)",
+    "Bayonetta (Bayonetta)", // Already there
+    "Jeanne (Bayonetta)",
+    "Loki (Bayonetta)",
+    "Rodin (Bayonetta)",
+    "Dante (Devil May Cry)", // Already there
+    "Vergil (Devil May Cry)", // Already there
+    "Nero (Devil May Cry)", // Already there
+    "Lady (Devil May Cry)",
+    "Trish (Devil May Cry)",
+    "V (Devil May Cry)",
+    "Mundus (Devil May Cry)",
+    "Arkham (Devil May Cry)",
+    "Sparda (Devil May Cry)",
+    "Tanjiro Kamado (Demon Slayer)", // Already there
+    "Nezuko Kamado (Demon Slayer)", // Already there
+    "Zenitsu Agatsuma (Demon Slayer)", // Already there
+    "Inosuke Hashibira (Demon Slayer)", // Already there
+    "Giyu Tomioka (Demon Slayer)", // Already there
+    "Shinobu Kocho (Demon Slayer)", // Already there
+    "Kyojuro Rengoku (Demon Slayer)", // Already there
+    "Tengen Uzui (Demon Slayer)", // Already there
+    "Muzan Kibutsuji (Demon Slayer)", // Already there
+    "Akaza (Demon Slayer)", // Already there
+    "Doma (Demon Slayer)", // Already there
+    "Kokushibo (Demon Slayer)", // Already there
+    "Sanemi Shinazugawa (Demon Slayer)",
+    "Obanai Iguro (Demon Slayer)",
+    "Mitsuri Kanroji (Demon Slayer)",
+    "Muichiro Tokito (Demon Slayer)",
+    "Gyomei Himejima (Demon Slayer)",
+    "Hantengu (Demon Slayer)",
+    "Gyutaro (Demon Slayer)",
+    "Daki (Demon Slayer)",
+    "Kaigaku (Demon Slayer)",
+    "Enmu (Demon Slayer)",
+    "Jotaro Kujo (JoJo's Bizarre Adventure)", // Already there
+    "Dio Brando (JoJo's Bizarre Adventure)", // Already there
+    "Joseph Joestar (JoJo's Bizarre Adventure)", // Already there
+    "Jolyne Cujoh (JoJo's Bizarre Adventure)", // Already there
+    "Jonathan Joestar (JoJo's Bizarre Adventure)",
+    "Noriaki Kakyoin (JoJo's Bizarre Adventure)",
+    "Jean Pierre Polnareff (JoJo's Bizarre Adventure)",
+    "Muhammad Avdol (JoJo's Bizarre Adventure)",
+    "Iggy (JoJo's Bizarre Adventure)",
+    "Josuke Higashikata (JoJo's Bizarre Adventure)",
+    "Giorno Giovanna (JoJo's Bizarre Adventure)",
+    "Diavolo (JoJo's Bizarre Adventure)",
+    "Rohan Kishibe (JoJo's Bizarre Adventure)",
+    "Bruno Bucciarati (JoJo's Bizarre Adventure)",
+    "Guido Mista (JoJo's Bizarre Adventure)",
+    "Pannacotta Fugo (JoJo's Bizarre Adventure)",
+    "Narancia Ghirga (JoJo's Bizarre Adventure)",
+    "Leone Abbacchio (JoJo's Bizarre Adventure)",
+    "Enrico Pucci (JoJo's Bizarre Adventure)",
+    "Johnny Joestar (JoJo's Bizarre Adventure)",
+    "Funny Valentine (JoJo's Bizarre Adventure)",
+    "Yoshikage Kira (JoJo's Bizarre Adventure)",
+    "Weather Report (JoJo's Bizarre Adventure)",
+    "Alucard (Castlevania)", // Already there
+    "Simon Belmont (Castlevania)", // Already there
+    "Richter Belmont (Castlevania)", // Already there
+    "Dracula (Castlevania)", // Already there
+    "Maria Renard (Castlevania)",
+    "Sypha Belnades (Castlevania)",
+    "Trevor Belmont (Castlevania)",
+    "Carmilla (Castlevania)",
+    "Death (Castlevania)",
+    "Anya Forger (Spy x Family)", // Already there
+    "Loid Forger (Spy x Family)", // Already there
+    "Yor Forger (Spy x Family)", // Already there
+    "Bond Forger (Spy x Family)", // Already there
+    "Satoru Gojo (Jujutsu Kaisen)", // Already there
+    "Ryomen Sukuna (Jujutsu Kaisen)", // Already there
+    "Yuji Itadori (Jujutsu Kaisen)", // Already there
+    "Megumi Fushiguro (Jujutsu Kaisen)", // Already there
+    "Nobara Kugisaki (Jujutsu Kaisen)", // Already there
+    "Suguru Geto (Jujutsu Kaisen)", // Already there
+    "Mahito (Jujutsu Kaisen)", // Already there
+    "Kento Nanami (Jujutsu Kaisen)",
+    "Maki Zenin (Jujutsu Kaisen)",
+    "Panda (Jujutsu Kaisen)",
+    "Toge Inumaki (Jujutsu Kaisen)",
+    "Yuta Okkotsu (Jujutsu Kaisen)",
+    "Rika Orimoto (Jujutsu Kaisen)",
+    "Toji Fushiguro (Jujutsu Kaisen)",
+    "Jogo (Jujutsu Kaisen)",
+    "Hanami (Jujutsu Kaisen)",
+    "Dagon (Jujutsu Kaisen)",
+    "Kenjaku (Jujutsu Kaisen)",
+    "Denji (Chainsaw Man)", // Already there
+    "Power (Chainsaw Man)", // Already there
+    "Aki Hayakawa (Chainsaw Man)", // Already there
+    "Makima (Chainsaw Man)", // Already there
+    "Kishibe (Chainsaw Man)", // Already there
+    "Reze (Chainsaw Man)", // Already there
+    "Quanxi (Chainsaw Man)", // Already there
+    "Santa Claus (Chainsaw Man)", // Already there
+    "Angel Devil (Chainsaw Man)",
+    "Himeno (Chainsaw Man)",
+    "Kobeni Higashiyama (Chainsaw Man)",
+    "Cosmo (Chainsaw Man)",
+    "Darkness Devil (Chainsaw Man)",
+    "Gun Devil (Chainsaw Man)",
+    "Kenshiro (Fist of the North Star)", // Already there
+    "Raoh (Fist of the North Star)", // Already there
+    "Toki (Fist of the North Star)",
+    "Jagi (Fist of the North Star)",
+    "Shin (Fist of the North Star)",
+    "Souther (Fist of the North Star)",
+    "Ryuga (Fist of the North Star)",
+    "Fudo of the Mountains (Fist of the North Star)",
+    "Shu (Fist of the North Star)",
+    "Rei (Fist of the North Star)",
+    "Asta (Black Clover)", // Already there
+    "Yuno (Black Clover)", // Already there
+    "Yami Sukehiro (Black Clover)", // Already there
+    "Licht (Black Clover)", // Already there
+    "Noelle Silva (Black Clover)",
+    "Magna Swing (Black Clover)",
+    "Luck Voltia (Black Clover)",
+    "Vanessa Enoteca (Black Clover)",
+    "Gauche Adlai (Black Clover)",
+    "Finral Roulacase (Black Clover)",
+    "Gordon Agrippa (Black Clover)",
+    "Zora Ideale (Black Clover)",
+    "Nero (Black Clover)",
+    "Julius Novachrono (Black Clover)",
+    "Fuegoleon Vermillion (Black Clover)",
+    "Charlotte Roselei (Black Clover)",
+    "Dorothy Unsworth (Black Clover)",
+    "Jack the Ripper (Black Clover)",
+    "Mereoleona Vermillion (Black Clover)",
+    "Patry (Black Clover)",
+    "Zagred (Black Clover)",
+    "Lucifero (Black Clover)",
+    "Natsu Dragneel (Fairy Tail)", // Already there
+    "Lucy Heartfilia (Fairy Tail)", // Already there
+    "Gray Fullbuster (Fairy Tail)", // Already there
+    "Erza Scarlet (Fairy Tail)", // Already there
+    "Zeref Dragneel (Fairy Tail)", // Already there
+    "Acnologia (Fairy Tail)", // Already there
+    "Happy (Fairy Tail)",
+    "Carla (Fairy Tail)",
+    "Gajeel Redfox (Fairy Tail)",
+    "Wendy Marvell (Fairy Tail)",
+    "Juvia Lockser (Fairy Tail)",
+    "Mirajane Strauss (Fairy Tail)",
+    "Laxus Dreyar (Fairy Tail)",
+    "Mavis Vermillion (Fairy Tail)",
+    "August (Fairy Tail)",
+    "Brandish µ (Fairy Tail)",
+    "Irene Belserion (Fairy Tail)",
+    "God Serena (Fairy Tail)",
+    "Maka Albarn (Soul Eater)", // Already there
+    "Soul Eater Evans (Soul Eater)", // Already there
+    "Black Star (Soul Eater)", // Already there
+    "Death the Kid (Soul Eater)", // Already there
+    "Tsubaki Nakatsukasa (Soul Eater)",
+    "Liz Thompson (Soul Eater)",
+    "Patty Thompson (Soul Eater)",
+    "Franken Stein (Soul Eater)",
+    "Spirit Albarn (Soul Eater)",
+    "Medusa Gorgon (Soul Eater)",
+    "Arachne Gorgon (Soul Eater)",
+    "Asura (Soul Eater)",
+    "Shinra Kusakabe (Fire Force)", // Already there
+    "Arthur Boyle (Fire Force)", // Already there
+    "Benimaru Shinmon (Fire Force)", // Already there
+    "Sho Kusakabe (Fire Force)", // Already there
+    "Akitaru Obi (Fire Force)",
+    "Takehisa Hinawa (Fire Force)",
+    "Maki Oze (Fire Force)",
+    "Iris (Fire Force)",
+    "Tamaki Kotatsu (Fire Force)",
+    "Leonard Burns (Fire Force)",
+    "Joker (Fire Force)",
+    "Inca Kasugatani (Fire Force)",
+    "Haumea (Fire Force)",
+    "Ritsu (Fire Force)",
+    "Dragon (Fire Force)",
+    "Senku Ishigami (Dr. Stone)", // Already there
+    "Tsukasa Shishio (Dr. Stone)", // Already there
+    "Taiju Oki (Dr. Stone)",
+    "Yuzuriha Ogawa (Dr. Stone)",
+    "Kohaku (Dr. Stone)",
+    "Chrome (Dr. Stone)",
+    "Gen Asagiri (Dr. Stone)",
+    "Ryusui Nanami (Dr. Stone)",
+    "Hyoga (Dr. Stone)",
+    "Homura (Dr. Stone)",
+    "Ibuki (Dr. Stone)",
+    "Mozu (Dr. Stone)",
+    "Rimuru Tempest (That Time I Got Reincarnated as a Slime)", // Already there
+    "Milim Nava (That Time I Got Reincarnated as a Slime)", // Already there
+    "Guy Crimson (That Time I Got Reincarnated as a Slime)", // Already there
+    "Shion (That Time I Got Reincarnated as a Slime)",
+    "Benimaru (That Time I Got Reincarnated as a Slime)",
+    "Diablo (That Time I Got Reincarnated as a Slime)",
+    "Veldora Tempest (That Time I Got Reincarnated as a Slime)",
+    "Luminus Valentine (That Time I Got Reincarnated as a Slime)",
+    "Clayman (That Time I Got Reincarnated as a Slime)",
+    "Leon Cromwell (That Time I Got Reincarnated as a Slime)",
+    "Chloe O'Bell (That Time I Got Reincarnated as a Slime)",
+    "Velgrynd (That Time I Got Reincarnated as a Slime)",
+    "Velzard (That Time I Got Reincarnated as a Slime)",
+    "Michael (That Time I Got Reincarnated as a Slime)",
+    "Ainz Ooal Gown (Overlord)", // Already there
+    "Albedo (Overlord)", // Already there
+    "Shalltear Bloodfallen (Overlord)", // Already there
+    "Demiurge (Overlord)",
+    "Cocytus (Overlord)",
+    "Aura Bella Fiora (Overlord)",
+    "Mare Bello Fiore (Overlord)",
+    "Sebas Tian (Overlord)",
+    "Pandora's Actor (Overlord)",
+    "Rubedo (Overlord)",
+    "Victim (Overlord)",
+    "Gargantua (Overlord)",
+    "Nigredo (Overlord)",
+    "Pestonya S. Wankel (Overlord)",
+    "Tsuare (Overlord)",
+    "Gazef Stronoff (Overlord)",
+    "Brain Unglaus (Overlord)",
+    "Climb (Overlord)",
+    "Subaru Natsuki (Re:ZERO)", // Already there
+    "Emilia (Re:ZERO)", // Already there
+    "Rem (Re:ZERO)", // Already there
+    "Reinhard van Astrea (Re:ZERO)", // Already there
+    "Ram (Re:ZERO)",
+    "Beatrice (Re:ZERO)",
+    "Roswaal L. Mathers (Re:ZERO)",
+    "Puck (Re:ZERO)",
+    "Crusch Karsten (Re:ZERO)",
+    "Felix Argyle (Re:ZERO)",
+    "Priscilla Barielle (Re:ZERO)",
+    "Aldebaran (Re:ZERO)",
+    "Anastasia Hoshin (Re:ZERO)",
+    "Julius Juukulius (Re:ZERO)",
+    "Felt (Re:ZERO)",
+    "Reid Astrea (Re:ZERO)",
+    "Satella (Re:ZERO)",
+    "Pandora (Re:ZERO)",
+    "Regulus Corneas (Re:ZERO)",
+    "Rudeus Greyrat (Mushoku Tensei)", // Already there
+    "Eris Boreas Greyrat (Mushoku Tensei)", // Already there
+    "Sylphiette (Mushoku Tensei)", // Already there
+    "Roxy Migurdia (Mushoku Tensei)", // Already there
+    "Orsted (Mushoku Tensei)", // Already there
+    "Ruijerd Superdia (Mushoku Tensei)",
+    "Ghisleine Dedoldia (Mushoku Tensei)",
+    "Paul Greyrat (Mushoku Tensei)",
+    "Zenith Greyrat (Mushoku Tensei)",
+    "Lilia (Mushoku Tensei)",
+    "Elinalise Dragonroad (Mushoku Tensei)",
+    "Nanahoshi (Mushoku Tensei)",
+    "Aisha Greyrat (Mushoku Tensei)",
+    "Ars Greyrat (Mushoku Tensei)",
+    "Luke Notos Greyrat (Mushoku Tensei)",
+    "Percival (Mushoku Tensei)",
+    "Tanya Degurechaff (Saga of Tanya the Evil)", // Already there
+    "Visha (Saga of Tanya the Evil)",
+    "Weiss (Saga of Tanya the Evil)",
+    "Schugel (Saga of Tanya the Evil)",
+    "Mary Sue (Saga of Tanya the Evil)",
+    "Being X (Saga of Tanya the Evil)",
+    "Naofumi Iwatani (The Rising of the Shield Hero)", // Already there
+    "Raphtalia (The Rising of the Shield Hero)", // Already there
+    "Filo (The Rising of the Shield Hero)", // Already there
+    "Melty Q. Melromarc (The Rising of the Shield Hero)",
+    "Glass (The Rising of the Shield Hero)",
+    "L'Arc Berg (The Rising of the Shield Hero)",
+    "Therese Alexandrite (The Rising of the Shield Hero)",
+    "Fitoria (The Rising of the Shield Hero)",
+    "Bitch/Malty S. Melromarc (The Rising of the Shield Hero)",
+    "Trash/Aultcray XXXII Melromarc (The Rising of the Shield Hero)",
+    "Seiya Ryuuguuin (Cautious Hero)", // Already there
+    "Ristarte (Cautious Hero)",
+    "Mash (Cautious Hero)",
+    "Elulu (Cautious Hero)",
+    "Ariadoa (Cautious Hero)",
+    "Ishtar (Cautious Hero)",
+    "Chaos Machina (Cautious Hero)",
+    "Demon Lord Artemaeus (Cautious Hero)",
+    "Kumoko/Shiro (So I'm a Spider, So What?)", // Already there
+    "Shun Uchiha (So I'm a Spider, So What?)",
+    "Katya (So I'm a Spider, So What?)",
+    "Fei (So I'm a Spider, So What?)",
+    "Potimas (So I'm a Spider, So What?)",
+    "Gulie (So I'm a Spider, So What?)",
+    "Ariel (So I'm a Spider, So What?)",
+    "D (So I'm a Spider, So What?)",
+    "Anos Voldigoad (The Misfit of Demon King Academy)", // Already there
+    "Misha Necron (The Misfit of Demon King Academy)",
+    "Sasha Necron (The Misfit of Demon King Academy)",
+    "Zeshia Bianca (The Misfit of Demon King Academy)",
+    "Lay Glanzudlii (The Misfit of Demon King Academy)",
+    "Shin Reglia (The Misfit of Demon King Academy)",
+    "Eleonore Bianca (The Misfit of Demon King Academy)",
+    "Graham (The Misfit of Demon King Academy)",
+    "Delsgade (The Misfit of Demon King Academy)",
+    "Goblin Slayer (Goblin Slayer)", // Already there
+    "Priestess (Goblin Slayer)",
+    "High Elf Archer (Goblin Slayer)",
+    "Dwarf Shaman (Goblin Slayer)",
+    "Lizard Priest (Goblin Slayer)",
+    "Cow Girl (Goblin Slayer)",
+    "Guild Girl (Goblin Slayer)",
+    "Sword Maiden (Goblin Slayer)",
+    "Ogre (Goblin Slayer)",
+    "Giant (Goblin Slayer)",
+    "Goblin Champion (Goblin Slayer)",
+    "Goblin Lord (Goblin Slayer)",
+    "Hajime Nagumo (Arifureta)", // Already there
+    "Yue (Arifureta)", // Already there
+    "Shea Haulia (Arifureta)", // Already there
+    "Tio Klarus (Arifureta)",
+    "Kaori Shirasaki (Arifureta)",
+    "Shizuku Yaegashi (Arifureta)",
+    "Myu (Arifureta)",
+    "Nagumo Kaoruko (Arifureta)",
+    "Eri (Arifureta)",
+    "Freid Bagwa (Arifureta)",
+    "Thorfinn (Vinland Saga)", // Already there
+    "Askeladd (Vinland Saga)", // Already there
+    "Canute (Vinland Saga)", // Already there
+    "Thorkell (Vinland Saga)", // Already there
+    "Bjorn (Vinland Saga)",
+    "Leif Erikson (Vinland Saga)",
+    "Ketil (Vinland Saga)",
+    "Olmar (Vinland Saga)",
+    "Snake (Vinland Saga)",
+    "Einar (Vinland Saga)",
+    "Gudrid (Vinland Saga)",
+    "Floki (Vinland Saga)",
+    "Askell (Vinland Saga)",
+    "Garm (Vinland Saga)",
+    "Baldr (Vinland Saga)",
+    "Eleven (Stranger Things)", // Already there
+    "Vecna (Stranger Things)", // Already there
+    "Mike Wheeler (Stranger Things)",
+    "Dustin Henderson (Stranger Things)",
+    "Lucas Sinclair (Stranger Things)",
+    "Will Byers (Stranger Things)",
+    "Max Mayfield (Stranger Things)",
+    "Nancy Wheeler (Stranger Things)",
+    "Jonathan Byers (Stranger Things)",
+    "Steve Harrington (Stranger Things)",
+    "Robin Buckley (Stranger Things)",
+    "Eddie Munson (Stranger Things)",
+    "Joyce Byers (Stranger Things)",
+    "Jim Hopper (Stranger Things)",
+    "Erica Sinclair (Stranger Things)",
+    "The Demogorgon (Stranger Things)",
+    "The Mind Flayer (Stranger Things)",
+    "Ender Dragon (Minecraft)", // Already there
+    "Warden (Minecraft)", // Already there
+    "Steve (Minecraft)", // Already there
+    "Alex (Minecraft)",
+    "Zombie (Minecraft)",
+    "Creeper (Minecraft)",
+    "Skeleton (Minecraft)",
+    "Spider (Minecraft)",
+    "Enderman (Minecraft)",
+    "Piglin (Minecraft)",
+    "Ghast (Minecraft)",
+    "Wither (Minecraft)",
+    "Elder Guardian (Minecraft)",
+    "Illusioner (Minecraft)",
+    "Ravager (Minecraft)",
+    "Vex (Minecraft)",
+    "Blaze (Minecraft)",
+    "Drowned (Minecraft)",
+    "Evoker (Minecraft)",
+    "Vindicator (Minecraft)",
+    "Zoglin (Minecraft)",
+    "Hoglin (Minecraft)",
+    "Axolotl (Minecraft)",
+    "Goat (Minecraft)",
+    "Allay (Minecraft)",
+    "Sniffer (Minecraft)",
+    "Camel (Minecraft)",
+    "Rascal (Minecraft)",
+    "Tuff Golem (Minecraft)",
+    "The Player (Minecraft)", // Generic Player character
+    "Herobrine (Minecraft Legends)", // Fan-made character, but popular
+    "Terminator (T-800) (Terminator)", // Already there
+    "Terminator (T-1000) (Terminator)", // Already there
+    "Sarah Connor (Terminator)", // Already there
+    "Kyle Reese (Terminator)",
+    "John Connor (Terminator)",
+    "T-X (Terminator)",
+    "Grace (Terminator: Dark Fate)",
+    "Rev-9 (Terminator: Dark Fate)",
+    "Ellen Ripley (Alien)", // Already there
+    "Xenomorph (Alien)", // Already there
+    "Queen Xenomorph (Alien)",
+    "Newborn (Alien Resurrection)",
+    "Predator (Predator)", // Already there
+    "Scar Predator (Alien vs. Predator)",
+    "Wolf Predator (Alien vs. Predator: Requiem)",
+    "Fugitive Predator (The Predator)",
+    "Berserker Predator (Predators)",
+    "J. Jonah Jameson (Spider-Man)", // Already there
+    "Alfred Pennyworth (Batman)", // Already there
+    "Mr. Meeseeks (Rick and Morty)", // Already there
+    "Kermit the Frog (Muppets)", // Already there
+    "Miss Piggy (Muppets)", // Already there
+    "Animal (Muppets)", // Already there
+    "Fozzie Bear (Muppets)",
+    "Gonzo (Muppets)",
+    "Rizzo the Rat (Muppets)",
+    "Pongo (101 Dalmatians)", // Already there
+    "Perdita (101 Dalmatians)", // Already there
+    "Cruella de Vil (101 Dalmatians)", // Already there
+    "The Entire Dalmatians Family (101 Dalmatians)", // Already there
+    "Captain Jack Sparrow (Pirates of the Caribbean)", // Already there
+    "Hector Barbossa (Pirates of the Caribbean)", // Already there
+    "Davy Jones (Pirates of the Caribbean)", // Already there
+    "Elizabeth Swann (Pirates of the Caribbean)", // Already there
+    "Will Turner (Pirates of the Caribbean)", // Already there
+    "Lord Cutler Beckett (Pirates of the Caribbean)",
+    "Blackbeard (Pirates of the Caribbean)",
+    "Armando Salazar (Pirates of the Caribbean)",
+    "Harry Potter (Harry Potter)", // Already there
+    "Ron Weasley (Harry Potter)", // Already there
+    "Hermione Granger (Harry Potter)", // Already there
+    "Lord Voldemort (Harry Potter)", // Already there
+    "Albus Dumbledore (Harry Potter)", // Already there
+    "Severus Snape (Harry Potter)", // Already there
+    "Draco Malfoy (Harry Potter)", // Already there
+    "Rubeus Hagrid (Harry Potter)", // Already there
+    "Bellatrix Lestrange (Harry Potter)",
+    "Dolores Umbridge (Harry Potter)",
+    "Lucius Malfoy (Harry Potter)",
+    "Neville Longbottom (Harry Potter)",
+    "Luna Lovegood (Harry Potter)",
+    "Ginny Weasley (Harry Potter)",
+    "Sirius Black (Harry Potter)",
+    "Remus Lupin (Harry Potter)",
+    "Minerva McGonagall (Harry Potter)",
+    "Filius Flitwick (Harry Potter)",
+    "Pomona Sprout (Harry Potter)",
+    "Sybill Trelawney (Harry Potter)",
+    "Argus Filch (Harry Potter)",
+    "Dobby (Harry Potter)",
+    "Kreacher (Harry Potter)",
+    "Hedwig (Harry Potter)",
+    // DC Comics (more)
+    "Wonder Woman (DC)", // Already there
+    "The Flash (Barry Allen) (DC)", // Already there
+    "Green Lantern (Hal Jordan) (DC)", // Already there
+    "Aquaman (DC)", // Already there
+    "Shazam (DC)", // Already there
+    "Cyborg (DC)", // Already there
+    "Nightwing (DC)",
+    "Red Hood (DC)",
+    "Robin (Damian Wayne) (DC)",
+    "Batgirl (Barbara Gordon) (DC)",
+    "Supergirl (DC)",
+    "Power Girl (DC)",
+    "Martian Manhunter (DC)",
+    "Green Arrow (DC)",
+    "Black Canary (DC)",
+    "Zatanna (DC)",
+    "Constantine (DC)",
+    "Swamp Thing (DC)",
+    "Doctor Fate (DC)",
+    "Vandal Savage (DC)",
+    "Deathstroke (DC)",
+    "Ra's al Ghul (DC)",
+    "Bane (DC)",
+    "Poison Ivy (DC)",
+    "Catwoman (DC)",
+    "Riddler (DC)",
+    "Two-Face (DC)",
+    "Scarecrow (DC)",
+    "Killer Croc (DC)",
+    "Gorilla Grodd (DC)",
+    "Reverse-Flash (DC)",
+    "Zoom (DC)",
+    "Sinestro (DC)",
+    "General Zod (DC)",
+    "Doomsday (DC)",
+    "Amazo (DC)",
+    "Starro (DC)",
+    "Cheetah (DC)",
+    "Circe (DC)",
+    "Ares (DC)",
+    "Ocean Master (DC)",
+    "Black Manta (DC)",
+    "Captain Cold (DC)",
+    "Grodd (DC)",
+    "King Shark (DC)",
+    "Peacemaker (DC)",
+    "Bloodsport (DC)",
+    "Deadshot (DC)",
+    "Amanda Waller (DC)",
+    "Red Tornado (DC)",
+    "Plastic Man (DC)",
+    "Booster Gold (DC)",
+    "Blue Beetle (Jaime Reyes) (DC)",
+    "Static Shock (DC)",
+    "Black Lightning (DC)",
+    "Firestorm (DC)",
+    "Atom (Ray Palmer) (DC)",
+    "Hawkman (DC)",
+    "Hawkgirl (DC)",
+    "Metamorpho (DC)",
+    "Elongated Man (DC)",
+    "The Question (DC)",
+    "Rorschach (Watchmen)",
+    "Doctor Manhattan (Watchmen)",
+    "Ozymandias (Watchmen)",
+    "Silk Spectre II (Watchmen)",
+    "Nite Owl II (Watchmen)",
+    "The Comedian (Watchmen)",
+    // Marvel Comics (more)
+    "Captain America (Marvel)", // Already there
+    "Thor (Marvel)", // Already there
+    "Hulk (Marvel)", // Already there
+    "Black Widow (Marvel)", // Already there
+    "Hawkeye (Marvel)", // Already there
+    "Wolverine (Marvel)", // Already there
+    "Deadpool (Marvel)", // Already there
+    "Doctor Strange (Marvel)", // Already there
+    "Black Panther (Marvel)", // Already there
+    "Captain Marvel (Carol Danvers) (Marvel)", // Already there
+    "Thanos (Marvel)", // Already there
+    "Loki (Marvel)", // Already there
+    "Magneto (Marvel)", // Already there
+    "Doctor Doom (Marvel)", // Already there
+    "Iron Fist (Marvel)",
+    "Luke Cage (Marvel)",
+    "Jessica Jones (Marvel)",
+    "Daredevil (Marvel)",
+    "Punisher (Marvel)",
+    "Blade (Marvel)", // Already there
+    "Ghost Rider (Marvel)", // Already there
+    "Shang-Chi (Marvel)",
+    "She-Hulk (Marvel)", // Already there
+    "Miles Morales (Marvel)", // Already there
+    "Gwen Stacy (Spider-Gwen) (Marvel)", // Already there
+    "Ms. Marvel (Kamala Khan) (Marvel)", // Already there
+    "Scarlet Witch (Marvel)",
+    "Vision (Marvel)",
+    "Quicksilver (Marvel)",
+    "Ant-Man (Scott Lang) (Marvel)",
+    "Wasp (Hope van Dyne) (Marvel)",
+    "Falcon (Sam Wilson) (Marvel)",
+    "Winter Soldier (Bucky Barnes) (Marvel)",
+    "Star-Lord (Marvel)",
+    "Gamora (Marvel)",
+    "Drax the Destroyer (Marvel)",
+    "Rocket Raccoon (Marvel)",
+    "Groot (Marvel)",
+    "Dormammu (Marvel)",
+    "Ultron (Marvel)",
+    "Kang the Conqueror (Marvel)",
+    "Lizard (Marvel)",
+    "Sandman (Marvel)",
+    "Electro (Marvel)",
+    "Mysterio (Marvel)",
+    "Vulture (Marvel)",
+    "Kingpin (Marvel)",
+    "Bullseye (Marvel)",
+    "Taskmaster (Marvel)",
+    "Red Skull (Marvel)",
+    "Baron Zemo (Marvel)",
+    "Hela (Marvel)",
+    "Surtur (Marvel)",
+    "Ronan the Accuser (Marvel)",
+    "Super-Skrull (Marvel)",
+    "Galactus (Marvel)", // Already there
+    "Silver Surfer (Marvel)", // Already there
+    "Adam Warlock (Marvel)",
+    "Eternity (Marvel)",
+    "Infinity (Marvel)",
+    "Living Tribunal (Marvel)",
+    "One-Above-All (Marvel)",
+    "Mole Man (Marvel)",
+    "Blob (Marvel)",
+    "Toad (Marvel)",
+    "Sabretooth (Marvel)",
+    "Mystique (Marvel)",
+    "Nightcrawler (Marvel)",
+    "Storm (Marvel)",
+    "Cyclops (Marvel)",
+    "Jean Grey (Marvel)",
+    "Professor X (Marvel)",
+    "Beast (Marvel)",
+    "Rogue (Marvel)",
+    "Gambit (Marvel)",
+    "Juggernaut (Marvel)",
+    "Apocalypse (Marvel)",
+    "Mr. Sinister (Marvel)",
+    "Emma Frost (Marvel)",
+    "Angel (Marvel)",
+    "Colossus (Marvel)",
+    "Kitty Pryde (Marvel)",
+    "Iceman (Marvel)",
+    "Bishop (Marvel)",
+    "Cable (Marvel)",
+    "Domino (Marvel)",
+    "Psylocke (Marvel)",
+    "Doctor Octopus (Marvel)", // Already there
 ];
