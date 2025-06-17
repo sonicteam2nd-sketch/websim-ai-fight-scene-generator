@@ -12,6 +12,7 @@ const violenceLevelSlider = document.getElementById('violence-level');
 const violenceValueSpan = document.getElementById('violence-value');
 const lengthSlider = document.getElementById('length-slider');
 const lengthValueSpan = document.getElementById('length-value');
+const winnerSelect = document.getElementById('winner-select');
 
 // --- Constants ---
 const violenceLabels = ["Mild", "Moderate", "Intense", "Extreme", "Brutal", "OH GREAT HEAVENS"];
@@ -50,15 +51,44 @@ function populateDropdowns() {
     character1Select.value = "Goku (Dragon Ball)";
     character2Select.value = "Superman (DC)";
 
+    // Update winner select options based on current character selections
+    updateWinnerOptions();
+
     // Initialize slider value displays
     violenceValueSpan.textContent = violenceLabels[violenceLevelSlider.value - 1];
     lengthValueSpan.textContent = lengthLabels[lengthSlider.value - 1];
 }
 
+// Update winner select options dynamically
+function updateWinnerOptions() {
+    const char1 = character1Select.value;
+    const char2 = character2Select.value;
+
+    winnerSelect.innerHTML = '<option value="">AI Decides</option>'; // Default option
+
+    if (char1) {
+        const option1 = document.createElement('option');
+        option1.value = "character1";
+        option1.textContent = char1;
+        winnerSelect.appendChild(option1);
+    }
+    if (char2) {
+        const option2 = document.createElement('option');
+        option2.value = "character2";
+        option2.textContent = char2;
+        winnerSelect.appendChild(option2);
+    }
+}
+
+// Add event listeners for character select changes to update winner options
+character1Select.addEventListener('change', updateWinnerOptions);
+character2Select.addEventListener('change', updateWinnerOptions);
+
 // Generate fight scene using AI
 async function generateFightScene() {
     const char1 = character1Select.value;
     const char2 = character2Select.value;
+    const desiredWinner = winnerSelect.value; // Get the selected winner option
 
     const includeDialogue = includeDialogueCheckbox.checked;
     const violenceLevel = parseInt(violenceLevelSlider.value); // Get numerical value
@@ -112,11 +142,18 @@ async function generateFightScene() {
             prompt += ` Do NOT include any dialogue. Focus solely on the action and description.`;
         }
 
+        // Add winner preference
+        if (desiredWinner === "character1") {
+            prompt += ` Ensure that ${char1} wins the fight definitively.`;
+        } else if (desiredWinner === "character2") {
+            prompt += ` Ensure that ${char2} wins the fight definitively.`;
+        } else {
+            // If AI decides, just ensure there's a clear winner
+            prompt += ` Conclude the scene with a clear winner stated explicitly.`;
+        }
+
         // Add general instructions for tone and detail
         prompt += ` Focus on intense action, devastating blows, environmental destruction, and a clear winner or conclusion. Make it feel like a climactic battle.`;
-
-        // Add instruction to include a winner
-        prompt += ` Conclude the scene with a clear winner stated explicitly.`;
 
         // Call AI API
         const completion = await websim.chat.completions.create({
