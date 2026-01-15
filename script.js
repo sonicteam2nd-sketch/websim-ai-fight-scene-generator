@@ -45,7 +45,7 @@ const modelTypeSelect = document.getElementById('model-type');
 
 // --- Constants ---
 const violenceLabels = ["Not A Scratch", "Mild", "Moderate", "Intense", "Extreme", "Brutal", "OH GREAT HEAVENS"];
-const lengthLabels = ["Shrimp Sized", "Short", "Medium", "Long", "Very Long", "Marathon", "ACTUAL CINEMA LENGTH"];
+const lengthLabels = ["Shrimp Sized", "Short", "Medium", "Long", "Very Long", "Marathon", "ACTUAL CINEMA LENGTH", "ARE YOU EVEN GONNA READ ALL THAT??? (New max)"];
 const humorLabels = ["Light & Playful", "Sarcastic & Witty", "One Liners", "Edgy & Dark", "South Park Humor"];
 
 // --- Event Listeners for Preferences ---
@@ -367,7 +367,8 @@ async function generateFightScene() {
             case 4: lengthInstruction = "Make it a long, detailed fight."; break;
             case 5: lengthInstruction = "Make it a very long, extensive fight scene spanning multiple paragraphs."; break;
             case 6: lengthInstruction = "Make it an extremely long, marathon-length battle with many twists, turns, and phases."; break;
-            case 7: lengthInstruction = "Make it ACTUAL CINEMA LENGTH. This should be a massive, epic screenplay-style narrative with multiple acts, deep technical descriptions, and an immense word count. Push the length to the absolute maximum allowed."; break;
+            case 7: lengthInstruction = "Make it ACTUAL CINEMA LENGTH. This should be a massive, epic screenplay-style narrative with multiple acts, deep technical descriptions, and an immense word count."; break;
+            case 8: lengthInstruction = "ARE YOU EVEN GONNA READ ALL THAT??? This is the absolute maximum length possible. Write an exhaustive, multi-chapter epic. Detail every microscopic movement, every strategic thought, and every ripple in reality. This should be so long it feels like reading a full novella. Do not hold back on word count."; break;
         }
         prompt += ` ${lengthInstruction}`;
 
