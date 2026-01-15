@@ -179,6 +179,9 @@ function updateActiveModeBtn(activeBtn) {
 }
 
 function renderTeams() {
+    // Save current selection values to prevent them from resetting
+    const currentValues = Array.from(teamsContainer.querySelectorAll('select')).map(s => s.value);
+
     teamsContainer.innerHTML = '';
     teams.forEach((team, teamIndex) => {
         const teamCol = document.createElement('div');
@@ -206,6 +209,11 @@ function renderTeams() {
             opt.textContent = char;
             sel.appendChild(opt);
         });
+
+        // Restore the selection value if it existed previously
+        if (currentValues[teamIndex]) {
+            sel.value = currentValues[teamIndex];
+        }
         
         // Render list
         const listDiv = document.getElementById(`team-list-${teamIndex}`);
