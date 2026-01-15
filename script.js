@@ -45,7 +45,7 @@ const modelTypeSelect = document.getElementById('model-type');
 
 // --- Constants ---
 const violenceLabels = ["Not A Scratch", "Mild", "Moderate", "Intense", "Extreme", "Brutal", "OH GREAT HEAVENS"];
-const lengthLabels = ["Shrimp Sized", "Short", "Medium", "Long", "Very Long", "Marathon", "ACTUAL CINEMA LENGTH", "ARE YOU EVEN GONNA READ ALL THAT??? (New max)"];
+const lengthLabels = ["Shrimp Sized", "Short", "Medium", "Long", "Very Long", "Marathon", "ACTUAL CINEMA LENGTH", "ARE YOU EVEN GONNA READ ALL THAT???"];
 const humorLabels = ["Light & Playful", "Sarcastic & Witty", "One Liners", "Edgy & Dark", "South Park Humor"];
 
 // --- Event Listeners for Preferences ---
