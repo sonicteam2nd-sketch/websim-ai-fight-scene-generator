@@ -22,9 +22,9 @@ const winnerSelect = document.getElementById('winner-select');
 const modelTypeSelect = document.getElementById('model-type');
 
 // --- Constants ---
-const violenceLabels = ["Mild", "Moderate", "Intense", "Extreme", "Brutal", "OH GREAT HEAVENS"];
+const violenceLabels = ["Not A Scratch", "Mild", "Moderate", "Intense", "Extreme", "Brutal", "OH GREAT HEAVENS"];
 const lengthLabels = ["Short", "Medium", "Long", "Very Long", "Marathon"];
-const humorLabels = ["Light & Playful", "Sarcastic & Witty", "Edgy & Dark", "South Park Humor"];
+const humorLabels = ["Light & Playful", "Sarcastic & Witty", "One Liners", "Edgy & Dark", "South Park Humor"];
 
 // --- Event Listeners for Preferences ---
 violenceLevelSlider.addEventListener('input', () => {
@@ -133,8 +133,10 @@ async function generateFightScene() {
         const violenceDescription = violenceLabels[violenceLevel - 1].toLowerCase();
         prompt += ` The violence level should be ${violenceDescription}.`;
         // Add specific instruction for the highest level
-        if (violenceLevel === 6) {
+        if (violenceLevel === 7) {
              prompt += ` Do not hold back on describing the violence, injuries, and environmental destruction. Push the intensity to the absolute limit. Describe devastating and gruesome impacts.`;
+        } else if (violenceLevel === 1) {
+             prompt += ` The characters should not receive a single scratch. They should dodge everything or have invincible defenses, making the fight more about flair than damage.`;
         } else {
             prompt += ` Describe abilities and impacts with detail appropriate for this level.`;
         }
@@ -172,8 +174,10 @@ async function generateFightScene() {
 
             const humorDescription = humorLabels[humorLevel - 1];
             prompt += ` The humor and tone of the dialogue should be ${humorDescription}.`;
-            if (humorLevel === 4) {
+            if (humorLevel === 5) {
                 prompt += ` This means offensive, satirical, extremely dark, and socially boundary-pushing humor reminiscent of South Park.`;
+            } else if (humorLevel === 3) {
+                prompt += ` Focus on snappy, classic action-movie one-liners and quips.`;
             }
         } else {
             prompt += ` Do NOT include any dialogue. Focus solely on the action and description.`;
