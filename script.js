@@ -1,8 +1,10 @@
 import { characters } from './characters.js';
+import { locations } from './locations.js';
 
 // --- DOM Elements ---
 const character1Select = document.getElementById('character1');
 const character2Select = document.getElementById('character2');
+const locationSelect = document.getElementById('location-select');
 const generateButton = document.getElementById('generate-button');
 const outputDiv = document.getElementById('fight-scene-output');
 
@@ -68,6 +70,7 @@ function populateDropdowns() {
     character2Select.innerHTML = '';
     team1Select.innerHTML = '';
     team2Select.innerHTML = '';
+    locationSelect.innerHTML = '';
 
     characters.forEach(character => {
         const createOption = () => {
@@ -81,6 +84,13 @@ function populateDropdowns() {
         character2Select.appendChild(createOption());
         team1Select.appendChild(createOption());
         team2Select.appendChild(createOption());
+    });
+
+    locations.forEach(location => {
+        const opt = document.createElement('option');
+        opt.value = location === "AI Decides (Random)" ? "" : location;
+        opt.textContent = location;
+        locationSelect.appendChild(opt);
     });
 
     // Set initial values
@@ -217,6 +227,7 @@ async function generateFightScene() {
     const violenceLevel = parseInt(violenceLevelSlider.value); // Get numerical value
     const lengthLevel = parseInt(lengthSlider.value); // Get numerical value
     const modelType = modelTypeSelect.value;
+    const location = locationSelect.value;
 
     // Disable button and show loading message
     generateButton.disabled = true;
@@ -225,6 +236,10 @@ async function generateFightScene() {
     try {
         // Construct prompt based on preferences
         let prompt = `Write a fight scene between ${char1} and ${char2}.`;
+
+        if (location) {
+            prompt += ` The battle takes place at: ${location}. Incorporate the environment and its specific features into the choreography.`;
+        }
 
         // Add violence level detail
         const violenceDescription = violenceLabels[violenceLevel - 1].toLowerCase();

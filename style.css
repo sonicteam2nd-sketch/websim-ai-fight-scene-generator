@@ -139,6 +139,10 @@ h2 {
     text-align: left; /* Align text left within selector */
 }
 
+.location-selector {
+    max-width: 100%;
+}
+
 label {
     margin-bottom: 10px; /* Increased margin */
     font-weight: 700; /* Bold labels */
