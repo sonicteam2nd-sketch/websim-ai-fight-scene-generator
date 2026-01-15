@@ -8,6 +8,12 @@ const outputDiv = document.getElementById('fight-scene-output');
 
 // --- Preference Elements ---
 const includeDialogueCheckbox = document.getElementById('include-dialogue');
+const dialogueOptionsDiv = document.getElementById('dialogue-options');
+const profanityToggle = document.getElementById('profanity-toggle');
+const unhingedToggle = document.getElementById('unhinged-toggle');
+const humorDarknessSlider = document.getElementById('humor-darkness');
+const humorDarknessValueSpan = document.getElementById('humor-darkness-value');
+
 const violenceLevelSlider = document.getElementById('violence-level');
 const violenceValueSpan = document.getElementById('violence-value');
 const lengthSlider = document.getElementById('length-slider');
@@ -18,6 +24,7 @@ const modelTypeSelect = document.getElementById('model-type');
 // --- Constants ---
 const violenceLabels = ["Mild", "Moderate", "Intense", "Extreme", "Brutal", "OH GREAT HEAVENS"];
 const lengthLabels = ["Short", "Medium", "Long", "Very Long", "Marathon"];
+const humorLabels = ["Light & Playful", "Sarcastic & Witty", "Edgy & Dark", "South Park Humor"];
 
 // --- Event Listeners for Preferences ---
 violenceLevelSlider.addEventListener('input', () => {
@@ -26,6 +33,14 @@ violenceLevelSlider.addEventListener('input', () => {
 
 lengthSlider.addEventListener('input', () => {
     lengthValueSpan.textContent = lengthLabels[lengthSlider.value - 1];
+});
+
+includeDialogueCheckbox.addEventListener('change', () => {
+    dialogueOptionsDiv.style.display = includeDialogueCheckbox.checked ? 'block' : 'none';
+});
+
+humorDarknessSlider.addEventListener('input', () => {
+    humorDarknessValueSpan.textContent = humorLabels[humorDarknessSlider.value - 1];
 });
 
 // --- Functions ---
@@ -140,6 +155,26 @@ async function generateFightScene() {
         // Add dialogue preference
         if (includeDialogue) {
             prompt += ` Include dialogue where appropriate, showing their personalities and reactions during the fight.`;
+            
+            const profanity = profanityToggle.checked;
+            const unhinged = unhingedToggle.checked;
+            const humorLevel = parseInt(humorDarknessSlider.value);
+
+            if (profanity) {
+                prompt += ` The characters are allowed to use strong profanity and insults.`;
+            } else {
+                prompt += ` Keep the dialogue relatively clean, avoid heavy swearing.`;
+            }
+
+            if (unhinged) {
+                prompt += ` The dialogue and interactions should be completely unhinged, chaotic, and perhaps slightly nonsensical or uncomfortably intense.`;
+            }
+
+            const humorDescription = humorLabels[humorLevel - 1];
+            prompt += ` The humor and tone of the dialogue should be ${humorDescription}.`;
+            if (humorLevel === 4) {
+                prompt += ` This means offensive, satirical, extremely dark, and socially boundary-pushing humor reminiscent of South Park.`;
+            }
         } else {
             prompt += ` Do NOT include any dialogue. Focus solely on the action and description.`;
         }

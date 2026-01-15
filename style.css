@@ -107,6 +107,63 @@ select:focus {
     flex-wrap: wrap; /* Allow items to wrap on small screens */
 }
 
+.dialogue-container {
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.main-dialogue-toggle {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.sub-menu {
+    margin-left: 25px;
+    padding: 15px;
+    border-left: 3px solid #3498db;
+    background-color: rgba(255, 255, 255, 0.5);
+    border-radius: 0 8px 8px 0;
+    width: calc(100% - 40px);
+    display: block; /* Managed by JS for visibility */
+}
+
+.sub-preference-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.sub-preference-item:last-child {
+    margin-bottom: 0;
+}
+
+.sub-preference-item label {
+    font-size: 0.95em;
+    color: #444;
+}
+
+.sub-preference-item input[type="checkbox"] {
+    transform: scale(1.1);
+}
+
+.slider-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+.slider-item span {
+    text-align: left;
+    min-width: unset;
+    font-size: 0.9em;
+}
+
+.slider-item input[type="range"] {
+    width: 100%;
+    max-width: 100%;
+}
+
 .preference-item:last-child {
     margin-bottom: 0; /* Remove bottom margin from last item */
 }

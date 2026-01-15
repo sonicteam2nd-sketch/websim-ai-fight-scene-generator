@@ -31,10 +31,29 @@
 
         <div class="preferences">
             <h2>Preferences</h2>
-            <div class="preference-item">
-                <input type="checkbox" id="include-dialogue" checked>
-                <label for="include-dialogue">Include Dialogue</label>
+            <div class="preference-item dialogue-container">
+                <div class="main-dialogue-toggle">
+                    <input type="checkbox" id="include-dialogue" checked>
+                    <label for="include-dialogue">Include Dialogue</label>
+                </div>
+                
+                <div id="dialogue-options" class="sub-menu">
+                    <div class="sub-preference-item">
+                        <input type="checkbox" id="profanity-toggle">
+                        <label for="profanity-toggle">Allow Profanity</label>
+                    </div>
+                    <div class="sub-preference-item">
+                        <input type="checkbox" id="unhinged-toggle">
+                        <label for="unhinged-toggle">Unhinged / Chaotic</label>
+                    </div>
+                    <div class="sub-preference-item slider-item">
+                        <label for="humor-darkness">Humor Darkness:</label>
+                        <input type="range" id="humor-darkness" min="1" max="4" value="1">
+                        <span id="humor-darkness-value">Light & Playful</span>
+                    </div>
+                </div>
             </div>
+
             <div class="preference-item">
                 <label for="violence-level">Violence Level:</label>
                 <input type="range" id="violence-level" min="1" max="6" value="4">
