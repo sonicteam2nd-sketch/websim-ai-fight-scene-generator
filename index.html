@@ -53,7 +53,15 @@
                     <option value="character2">Character 2</option>
                 </select>
             </div>
-            <!-- Add more preferences here if needed -->
+            <div class="preference-item">
+                <label for="model-type">AI Model Type:</label>
+                <select id="model-type">
+                    <option value="regular" selected>Regular</option>
+                    <option value="fast">Fast (Snappy & Concise)</option>
+                    <option value="slow">Slow (Detailed & Thoughtful)</option>
+                    <option value="very-slow">Very Slow (Maximum Depth & Complexity)</option>
+                </select>
+            </div>
         </div>
 
         <button id="generate-button">Generate Fight Scene</button>

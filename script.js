@@ -13,6 +13,7 @@ const violenceValueSpan = document.getElementById('violence-value');
 const lengthSlider = document.getElementById('length-slider');
 const lengthValueSpan = document.getElementById('length-value');
 const winnerSelect = document.getElementById('winner-select');
+const modelTypeSelect = document.getElementById('model-type');
 
 // --- Constants ---
 const violenceLabels = ["Mild", "Moderate", "Intense", "Extreme", "Brutal", "OH GREAT HEAVENS"];
@@ -93,6 +94,7 @@ async function generateFightScene() {
     const includeDialogue = includeDialogueCheckbox.checked;
     const violenceLevel = parseInt(violenceLevelSlider.value); // Get numerical value
     const lengthLevel = parseInt(lengthSlider.value); // Get numerical value
+    const modelType = modelTypeSelect.value;
 
     if (!char1 || !char2) {
         outputDiv.innerHTML = "<p>Please select two characters.</p>";
@@ -150,6 +152,15 @@ async function generateFightScene() {
         } else {
             // If AI decides, just ensure there's a clear winner
             prompt += ` Conclude the scene with a clear winner stated explicitly.`;
+        }
+
+        // Add model type logic to simulate speed/complexity
+        if (modelType === "fast") {
+            prompt += ` Use a fast-paced, punchy writing style with short sentences and rapid-fire action.`;
+        } else if (modelType === "slow") {
+            prompt += ` Use a slow, methodical pace, describing the weight of every movement, the tactical thinking of the combatants, and the intricate details of their powers.`;
+        } else if (modelType === "very-slow") {
+            prompt += ` Use an extremely detailed, almost scientific level of description. Deeply explore the physics, the internal monologues, the atmospheric shifts, and the high-concept lore behind every single interaction.`;
         }
 
         // Add general instructions for tone and detail
