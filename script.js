@@ -45,7 +45,7 @@ const modelTypeSelect = document.getElementById('model-type');
 
 // --- Constants ---
 const violenceLabels = ["Not A Scratch", "Mild", "Moderate", "Intense", "Extreme", "Brutal", "OH GREAT HEAVENS"];
-const lengthLabels = ["Shrimp Sized", "Short", "Medium", "Long", "Very Long", "Marathon", "ACTUAL CINEMA LENGTH", "ARE YOU EVEN GONNA READ ALL THAT???"];
+const lengthLabels = ["Shrimp Sized", "Short", "Medium", "True Neutral", "Long", "Very Long", "Marathon", "ACTUAL CINEMA LENGTH", "ARE YOU EVEN GONNA READ ALL THAT???"];
 const humorLabels = ["Light & Playful", "Sarcastic & Witty", "One Liners", "Edgy & Dark", "South Park Humor"];
 
 // --- Event Listeners for Preferences ---
@@ -364,11 +364,12 @@ async function generateFightScene() {
             case 1: lengthInstruction = "Make it extremely short, like a 'shrimp sized' snippet. Just a few sentences or a very brief summary."; break;
             case 2: lengthInstruction = "Make it short and concise."; break;
             case 3: lengthInstruction = "Make it a medium-length battle."; break;
-            case 4: lengthInstruction = "Make it a long, detailed fight."; break;
-            case 5: lengthInstruction = "Make it a very long, extensive fight scene spanning multiple paragraphs."; break;
-            case 6: lengthInstruction = "Make it an extremely long, marathon-length battle with many twists, turns, and phases."; break;
-            case 7: lengthInstruction = "Make it ACTUAL CINEMA LENGTH. This should be a massive, epic screenplay-style narrative with multiple acts, deep technical descriptions, and an immense word count."; break;
-            case 8: lengthInstruction = "ARE YOU EVEN GONNA READ ALL THAT??? This is the absolute maximum length possible. Write an exhaustive, multi-chapter epic. Detail every microscopic movement, every strategic thought, and every ripple in reality. This should be so long it feels like reading a full novella. Do not hold back on word count."; break;
+            case 4: lengthInstruction = "Make it 'True Neutral' length – perfectly balanced, completely moderate, and standard for a professional fight scene description."; break;
+            case 5: lengthInstruction = "Make it a long, detailed fight."; break;
+            case 6: lengthInstruction = "Make it a very long, extensive fight scene spanning multiple paragraphs."; break;
+            case 7: lengthInstruction = "Make it an extremely long, marathon-length battle with many twists, turns, and phases."; break;
+            case 8: lengthInstruction = "Make it ACTUAL CINEMA LENGTH. This should be a massive, epic screenplay-style narrative with multiple acts, deep technical descriptions, and an immense word count."; break;
+            case 9: lengthInstruction = "ARE YOU EVEN GONNA READ ALL THAT??? This is the absolute maximum length possible. Write an exhaustive, multi-chapter epic. Detail every microscopic movement, every strategic thought, and every ripple in reality. This should be so long it feels like reading a full novella. Do not hold back on word count."; break;
         }
         prompt += ` ${lengthInstruction}`;
 
