@@ -23,7 +23,7 @@ const modelTypeSelect = document.getElementById('model-type');
 
 // --- Constants ---
 const violenceLabels = ["Not A Scratch", "Mild", "Moderate", "Intense", "Extreme", "Brutal", "OH GREAT HEAVENS"];
-const lengthLabels = ["Short", "Medium", "Long", "Very Long", "Marathon"];
+const lengthLabels = ["Shrimp Sized", "Short", "Medium", "Long", "Very Long", "Marathon", "ACTUAL CINEMA LENGTH"];
 const humorLabels = ["Light & Playful", "Sarcastic & Witty", "One Liners", "Edgy & Dark", "South Park Humor"];
 
 // --- Event Listeners for Preferences ---
@@ -145,11 +145,13 @@ async function generateFightScene() {
         const lengthDescription = lengthLabels[lengthLevel - 1].toLowerCase();
         let lengthInstruction = "";
         switch(lengthLevel) {
-            case 1: lengthInstruction = "Make it short and concise."; break;
-            case 2: lengthInstruction = "Make it a medium-length battle."; break;
-            case 3: lengthInstruction = "Make it a long, detailed fight."; break;
-            case 4: lengthInstruction = "Make it a very long, extensive fight scene spanning multiple paragraphs."; break;
-            case 5: lengthInstruction = "Make it an extremely long, marathon-length battle with many twists and turns."; break;
+            case 1: lengthInstruction = "Make it extremely short, like a 'shrimp sized' snippet. Just a few sentences or a very brief summary."; break;
+            case 2: lengthInstruction = "Make it short and concise."; break;
+            case 3: lengthInstruction = "Make it a medium-length battle."; break;
+            case 4: lengthInstruction = "Make it a long, detailed fight."; break;
+            case 5: lengthInstruction = "Make it a very long, extensive fight scene spanning multiple paragraphs."; break;
+            case 6: lengthInstruction = "Make it an extremely long, marathon-length battle with many twists, turns, and phases."; break;
+            case 7: lengthInstruction = "Make it ACTUAL CINEMA LENGTH. This should be a massive, epic screenplay-style narrative with multiple acts, deep technical descriptions, and an immense word count. Push the length to the absolute maximum allowed."; break;
         }
         prompt += ` ${lengthInstruction}`;
 
