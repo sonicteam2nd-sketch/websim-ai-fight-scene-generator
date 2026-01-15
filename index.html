@@ -24,6 +24,7 @@
             <div class="mode-buttons">
                 <button type="button" id="mode-1v1" class="mode-btn active">1 vs 1</button>
                 <button type="button" id="mode-team" class="mode-btn">Team Battle</button>
+                <button type="button" id="mode-br" class="mode-btn">Battle Royale</button>
             </div>
         </div>
 
@@ -38,22 +39,21 @@
             </div>
         </div>
 
-        <div id="team-selectors" class="selectors" style="display: none;">
-            <div class="team-column">
-                <label>Team 1</label>
-                <div class="team-add-row">
-                    <select id="team1-select"></select>
-                    <button id="add-to-team1" class="small-btn">+</button>
-                </div>
-                <div id="team1-list" class="team-list"></div>
+        <div id="team-selectors" class="selectors" style="display: none; flex-direction: column;">
+            <div id="teams-container" class="teams-grid">
+                <!-- Teams will be dynamically injected here -->
             </div>
-            <div class="team-column">
-                <label>Team 2</label>
+            <button id="add-new-team-btn" class="secondary-btn">Add Another Team</button>
+        </div>
+
+        <div id="br-selectors" class="selectors" style="display: none;">
+            <div class="team-column" style="max-width: 500px;">
+                <label>Combatants (Free-for-All)</label>
                 <div class="team-add-row">
-                    <select id="team2-select"></select>
-                    <button id="add-to-team2" class="small-btn">+</button>
+                    <select id="br-select"></select>
+                    <button id="add-to-br" class="small-btn">+</button>
                 </div>
-                <div id="team2-list" class="team-list"></div>
+                <div id="br-list" class="team-list"></div>
             </div>
         </div>
 
@@ -99,12 +99,10 @@
                 <input type="range" id="length-slider" min="1" max="7" value="5">
                 <span id="length-value">Very Long</span>
             </div>
-            <div class="preference-item">
+            <div class="preference-item" id="winner-container">
                 <label for="winner-select">Who Wins?</label>
                 <select id="winner-select">
                     <option value="">AI Decides</option>
-                    <option value="character1">Character 1</option>
-                    <option value="character2">Character 2</option>
                 </select>
             </div>
             <div class="preference-item">

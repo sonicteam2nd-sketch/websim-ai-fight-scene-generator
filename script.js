@@ -10,19 +10,21 @@ const outputDiv = document.getElementById('fight-scene-output');
 
 const mode1v1Btn = document.getElementById('mode-1v1');
 const modeTeamBtn = document.getElementById('mode-team');
+const modeBrBtn = document.getElementById('mode-br');
 const soloSelectors = document.getElementById('solo-selectors');
 const teamSelectors = document.getElementById('team-selectors');
+const brSelectors = document.getElementById('br-selectors');
 
-const team1Select = document.getElementById('team1-select');
-const team2Select = document.getElementById('team2-select');
-const addTeam1Btn = document.getElementById('add-to-team1');
-const addTeam2Btn = document.getElementById('add-to-team2');
-const team1ListDiv = document.getElementById('team1-list');
-const team2ListDiv = document.getElementById('team2-list');
+const teamsContainer = document.getElementById('teams-container');
+const addNewTeamBtn = document.getElementById('add-new-team-btn');
+
+const brSelect = document.getElementById('br-select');
+const addBrBtn = document.getElementById('add-to-br');
+const brListDiv = document.getElementById('br-list');
 
 let currentMode = '1v1';
-let team1 = [];
-let team2 = [];
+let teams = [[], []]; // Default 2 teams
+let brCombatants = [];
 
 // --- Preference Elements ---
 const includeDialogueCheckbox = document.getElementById('include-dialogue');
@@ -68,11 +70,12 @@ function populateDropdowns() {
     // Clear existing options
     character1Select.innerHTML = '';
     character2Select.innerHTML = '';
-    team1Select.innerHTML = '';
-    team2Select.innerHTML = '';
+    brSelect.innerHTML = '';
     locationSelect.innerHTML = '';
 
-    characters.forEach(character => {
+    const sortedCharacters = [...characters].sort();
+
+    sortedCharacters.forEach(character => {
         const createOption = () => {
             const opt = document.createElement('option');
             opt.value = character;
@@ -82,8 +85,7 @@ function populateDropdowns() {
         
         character1Select.appendChild(createOption());
         character2Select.appendChild(createOption());
-        team1Select.appendChild(createOption());
-        team2Select.appendChild(createOption());
+        brSelect.appendChild(createOption());
     });
 
     locations.forEach(location => {
@@ -97,7 +99,7 @@ function populateDropdowns() {
     character1Select.value = "Goku (Dragon Ball)";
     character2Select.value = "Superman (DC)";
 
-    // Update winner select options based on current character selections
+    renderTeams();
     updateWinnerOptions();
 
     // Initialize slider value displays
@@ -124,73 +126,145 @@ function updateWinnerOptions() {
             option2.textContent = char2;
             winnerSelect.appendChild(option2);
         }
-    } else {
-        const option1 = document.createElement('option');
-        option1.value = "character1";
-        option1.textContent = "Team 1";
-        winnerSelect.appendChild(option1);
-
-        const option2 = document.createElement('option');
-        option2.value = "character2";
-        option2.textContent = "Team 2";
-        winnerSelect.appendChild(option2);
+    } else if (currentMode === 'team') {
+        teams.forEach((team, index) => {
+            const opt = document.createElement('option');
+            opt.value = `team-${index}`;
+            opt.textContent = `Team ${index + 1}`;
+            winnerSelect.appendChild(opt);
+        });
+    } else if (currentMode === 'br') {
+        brCombatants.forEach((char, index) => {
+            const opt = document.createElement('option');
+            opt.value = `br-${index}`;
+            opt.textContent = char;
+            winnerSelect.appendChild(opt);
+        });
     }
 }
 
 // Mode switching
 mode1v1Btn.addEventListener('click', () => {
     currentMode = '1v1';
-    mode1v1Btn.classList.add('active');
-    modeTeamBtn.classList.remove('active');
+    updateActiveModeBtn(mode1v1Btn);
     soloSelectors.style.display = 'flex';
     teamSelectors.style.display = 'none';
+    brSelectors.style.display = 'none';
     updateWinnerOptions();
 });
 
 modeTeamBtn.addEventListener('click', () => {
     currentMode = 'team';
-    modeTeamBtn.classList.add('active');
-    mode1v1Btn.classList.remove('active');
+    updateActiveModeBtn(modeTeamBtn);
     soloSelectors.style.display = 'none';
     teamSelectors.style.display = 'flex';
+    brSelectors.style.display = 'none';
     updateWinnerOptions();
 });
 
-function renderTeamLists() {
-    team1ListDiv.innerHTML = '';
-    team1.forEach((char, index) => {
-        const div = document.createElement('div');
-        div.className = 'team-member';
-        div.innerHTML = `<span>${char}</span><span class="remove-btn" data-team="1" data-index="${index}">×</span>`;
-        team1ListDiv.appendChild(div);
-    });
+modeBrBtn.addEventListener('click', () => {
+    currentMode = 'br';
+    updateActiveModeBtn(modeBrBtn);
+    soloSelectors.style.display = 'none';
+    teamSelectors.style.display = 'none';
+    brSelectors.style.display = 'flex';
+    updateWinnerOptions();
+});
 
-    team2ListDiv.innerHTML = '';
-    team2.forEach((char, index) => {
-        const div = document.createElement('div');
-        div.className = 'team-member';
-        div.innerHTML = `<span>${char}</span><span class="remove-btn" data-team="2" data-index="${index}">×</span>`;
-        team2ListDiv.appendChild(div);
+function updateActiveModeBtn(activeBtn) {
+    [mode1v1Btn, modeTeamBtn, modeBrBtn].forEach(btn => btn.classList.remove('active'));
+    activeBtn.classList.add('active');
+}
+
+function renderTeams() {
+    teamsContainer.innerHTML = '';
+    teams.forEach((team, teamIndex) => {
+        const teamCol = document.createElement('div');
+        teamCol.className = 'team-column';
+        
+        let removeTeamHtml = teams.length > 2 ? `<button class="remove-team-btn" data-team-index="${teamIndex}">×</button>` : '';
+        
+        teamCol.innerHTML = `
+            ${removeTeamHtml}
+            <label>Team ${teamIndex + 1}</label>
+            <div class="team-add-row">
+                <select id="team-select-${teamIndex}"></select>
+                <button class="small-btn add-char-btn" data-team-index="${teamIndex}">+</button>
+            </div>
+            <div class="team-list" id="team-list-${teamIndex}"></div>
+        `;
+        
+        teamsContainer.appendChild(teamCol);
+        
+        // Populate select
+        const sel = document.getElementById(`team-select-${teamIndex}`);
+        [...characters].sort().forEach(char => {
+            const opt = document.createElement('option');
+            opt.value = char;
+            opt.textContent = char;
+            sel.appendChild(opt);
+        });
+        
+        // Render list
+        const listDiv = document.getElementById(`team-list-${teamIndex}`);
+        team.forEach((char, charIndex) => {
+            const div = document.createElement('div');
+            div.className = 'team-member';
+            div.innerHTML = `<span>${char}</span><span class="remove-char-btn" data-team-index="${teamIndex}" data-char-index="${charIndex}">×</span>`;
+            listDiv.appendChild(div);
+        });
     });
 }
 
-addTeam1Btn.addEventListener('click', () => {
-    team1.push(team1Select.value);
-    renderTeamLists();
+function renderBrList() {
+    brListDiv.innerHTML = '';
+    brCombatants.forEach((char, index) => {
+        const div = document.createElement('div');
+        div.className = 'team-member';
+        div.innerHTML = `<span>${char}</span><span class="remove-br-btn" data-index="${index}">×</span>`;
+        brListDiv.appendChild(div);
+    });
+}
+
+addNewTeamBtn.addEventListener('click', () => {
+    teams.push([]);
+    renderTeams();
+    updateWinnerOptions();
 });
 
-addTeam2Btn.addEventListener('click', () => {
-    team2.push(team2Select.value);
-    renderTeamLists();
+addBrBtn.addEventListener('click', () => {
+    brCombatants.push(brSelect.value);
+    renderBrList();
+    updateWinnerOptions();
 });
 
 document.addEventListener('click', (e) => {
-    if (e.target.classList.contains('remove-btn')) {
-        const team = e.target.dataset.team;
-        const index = parseInt(e.target.dataset.index);
-        if (team === '1') team1.splice(index, 1);
-        else team2.splice(index, 1);
-        renderTeamLists();
+    if (e.target.classList.contains('add-char-btn')) {
+        const idx = parseInt(e.target.dataset.teamIndex);
+        const sel = document.getElementById(`team-select-${idx}`);
+        teams[idx].push(sel.value);
+        renderTeams();
+    }
+    
+    if (e.target.classList.contains('remove-char-btn')) {
+        const tIdx = parseInt(e.target.dataset.teamIndex);
+        const cIdx = parseInt(e.target.dataset.charIndex);
+        teams[tIdx].splice(cIdx, 1);
+        renderTeams();
+    }
+    
+    if (e.target.classList.contains('remove-team-btn')) {
+        const idx = parseInt(e.target.dataset.teamIndex);
+        teams.splice(idx, 1);
+        renderTeams();
+        updateWinnerOptions();
+    }
+    
+    if (e.target.classList.contains('remove-br-btn')) {
+        const idx = parseInt(e.target.dataset.index);
+        brCombatants.splice(idx, 1);
+        renderBrList();
+        updateWinnerOptions();
     }
 });
 
@@ -200,12 +274,12 @@ character2Select.addEventListener('change', updateWinnerOptions);
 
 // Generate fight scene using AI
 async function generateFightScene() {
-    let char1, char2;
+    let battleDescription = "";
     const desiredWinner = winnerSelect.value; 
     
     if (currentMode === '1v1') {
-        char1 = character1Select.value;
-        char2 = character2Select.value;
+        const char1 = character1Select.value;
+        const char2 = character2Select.value;
         if (!char1 || !char2) {
             outputDiv.innerHTML = "<p>Please select two characters.</p>";
             return;
@@ -214,13 +288,21 @@ async function generateFightScene() {
             outputDiv.innerHTML = `<p>Both characters are the same! Maybe ${char1} fights their evil twin or a clone?</p>`;
             return;
         }
-    } else {
-        if (team1.length === 0 || team2.length === 0) {
-            outputDiv.innerHTML = "<p>Please add at least one character to each team.</p>";
+        battleDescription = `a fight scene between ${char1} and ${char2}`;
+    } else if (currentMode === 'team') {
+        const validTeams = teams.filter(t => t.length > 0);
+        if (validTeams.length < 2) {
+            outputDiv.innerHTML = "<p>Please add at least one character to at least two teams.</p>";
             return;
         }
-        char1 = "Team 1 (" + team1.join(", ") + ")";
-        char2 = "Team 2 (" + team2.join(", ") + ")";
+        const teamStrings = teams.map((t, i) => `Team ${i+1} (${t.join(", ")})`);
+        battleDescription = `a massive team battle between ${teamStrings.join(", and ")}`;
+    } else if (currentMode === 'br') {
+        if (brCombatants.length < 2) {
+            outputDiv.innerHTML = "<p>Please add at least two combatants for the Battle Royale.</p>";
+            return;
+        }
+        battleDescription = `a chaotic Battle Royale (free-for-all) between the following combatants: ${brCombatants.join(", ")}`;
     }
 
     const includeDialogue = includeDialogueCheckbox.checked;
@@ -235,7 +317,7 @@ async function generateFightScene() {
 
     try {
         // Construct prompt based on preferences
-        let prompt = `Write a fight scene between ${char1} and ${char2}.`;
+        let prompt = `Write ${battleDescription}.`;
 
         if (location) {
             prompt += ` The battle takes place at: ${location}. Incorporate the environment and its specific features into the choreography.`;
@@ -298,10 +380,17 @@ async function generateFightScene() {
         }
 
         // Add winner preference
-        if (desiredWinner === "character1") {
-            prompt += ` Ensure that ${currentMode === '1v1' ? char1 : 'Team 1'} wins the fight definitively.`;
-        } else if (desiredWinner === "character2") {
-            prompt += ` Ensure that ${currentMode === '1v1' ? char2 : 'Team 2'} wins the fight definitively.`;
+        if (desiredWinner) {
+            if (currentMode === '1v1') {
+                const winnerName = desiredWinner === "character1" ? character1Select.value : character2Select.value;
+                prompt += ` Ensure that ${winnerName} wins the fight definitively.`;
+            } else if (currentMode === 'team') {
+                const teamIdx = parseInt(desiredWinner.split('-')[1]);
+                prompt += ` Ensure that Team ${teamIdx + 1} wins the fight definitively.`;
+            } else if (currentMode === 'br') {
+                const brIdx = parseInt(desiredWinner.split('-')[1]);
+                prompt += ` Ensure that ${brCombatants[brIdx]} is the lone survivor and winner.`;
+            }
         } else {
             // If AI decides, just ensure there's a clear winner
             prompt += ` Conclude the scene with a clear winner stated explicitly.`;
