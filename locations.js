@@ -165,5 +165,15 @@ export const locations = [
     "Gluttony Layer (Ultrakill)",
     "New New York (Futurama)",
     "Langley Falls (American Dad)",
-    "The Park (Regular Show)"
+    "The Park (Regular Show)",
+    "Mandela County (The Mandela Catalogue)",
+    "The Statue of Liberty (The Monument Mythos)",
+    "Bons Burgers (The Walten Files)",
+    "Happy Meat Farms (Happy Meat Farms)",
+    "The Rolling Giant's Mall (The Oldest View)",
+    "The Home (Welcome Home)",
+    "The Iris (Gemini Home Entertainment)",
+    "Saint Juans (The Walten Files)",
+    "The Clayhill (Don't Hug Me I'm Scared)",
+    "The Grand Divide (The Monument Mythos)"
 ];
