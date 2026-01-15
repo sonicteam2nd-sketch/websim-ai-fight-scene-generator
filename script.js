@@ -17,10 +17,12 @@ const brSelectors = document.getElementById('br-selectors');
 
 const teamsContainer = document.getElementById('teams-container');
 const addNewTeamBtn = document.getElementById('add-new-team-btn');
+const clearTeamsBtn = document.getElementById('clear-teams-btn');
 
 const brSelect = document.getElementById('br-select');
 const addBrBtn = document.getElementById('add-to-br');
 const brListDiv = document.getElementById('br-list');
+const clearBrBtn = document.getElementById('clear-br-btn');
 
 let currentMode = '1v1';
 let teams = [[], []]; // Default 2 teams
@@ -232,8 +234,20 @@ addNewTeamBtn.addEventListener('click', () => {
     updateWinnerOptions();
 });
 
+clearTeamsBtn.addEventListener('click', () => {
+    teams = [[], []];
+    renderTeams();
+    updateWinnerOptions();
+});
+
 addBrBtn.addEventListener('click', () => {
     brCombatants.push(brSelect.value);
+    renderBrList();
+    updateWinnerOptions();
+});
+
+clearBrBtn.addEventListener('click', () => {
+    brCombatants = [];
     renderBrList();
     updateWinnerOptions();
 });

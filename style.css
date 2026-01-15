@@ -89,6 +89,13 @@ h2 {
     margin-bottom: 20px;
 }
 
+.button-row {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
 .team-column {
     flex: 1;
     min-width: 250px;

@@ -43,10 +43,13 @@
             <div id="teams-container" class="teams-grid">
                 <!-- Teams will be dynamically injected here -->
             </div>
-            <button id="add-new-team-btn" class="secondary-btn">Add Another Team</button>
+            <div class="button-row">
+                <button id="add-new-team-btn" class="secondary-btn">Add Another Team</button>
+                <button id="clear-teams-btn" class="secondary-btn" style="background-color: #7f8c8d;">Clear All Teams</button>
+            </div>
         </div>
 
-        <div id="br-selectors" class="selectors" style="display: none;">
+        <div id="br-selectors" class="selectors" style="display: none; flex-direction: column;">
             <div class="team-column" style="max-width: 500px;">
                 <label>Combatants (Free-for-All)</label>
                 <div class="team-add-row">
@@ -55,6 +58,7 @@
                 </div>
                 <div id="br-list" class="team-list"></div>
             </div>
+            <button id="clear-br-btn" class="secondary-btn" style="background-color: #7f8c8d; margin-top: 10px;">Clear All Combatants</button>
         </div>
 
         <div class="selectors">
