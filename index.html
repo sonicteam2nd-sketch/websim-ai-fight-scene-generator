@@ -18,7 +18,15 @@
     <div class="container">
         <h1>AI Fight Scene Generator</h1>
 
-        <div class="selectors">
+        <div class="mode-selector">
+            <label>Mode:</label>
+            <div class="mode-buttons">
+                <button type="button" id="mode-1v1" class="mode-btn active">1 vs 1</button>
+                <button type="button" id="mode-team" class="mode-btn">Team Battle</button>
+            </div>
+        </div>
+
+        <div id="solo-selectors" class="selectors">
             <div class="selector">
                 <label for="character1">Character 1:</label>
                 <select id="character1"></select>
@@ -26,6 +34,25 @@
             <div class="selector">
                 <label for="character2">Character 2:</label>
                 <select id="character2"></select>
+            </div>
+        </div>
+
+        <div id="team-selectors" class="selectors" style="display: none;">
+            <div class="team-column">
+                <label>Team 1</label>
+                <div class="team-add-row">
+                    <select id="team1-select"></select>
+                    <button id="add-to-team1" class="small-btn">+</button>
+                </div>
+                <div id="team1-list" class="team-list"></div>
+            </div>
+            <div class="team-column">
+                <label>Team 2</label>
+                <div class="team-add-row">
+                    <select id="team2-select"></select>
+                    <button id="add-to-team2" class="small-btn">+</button>
+                </div>
+                <div id="team2-list" class="team-list"></div>
             </div>
         </div>
 

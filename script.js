@@ -6,6 +6,22 @@ const character2Select = document.getElementById('character2');
 const generateButton = document.getElementById('generate-button');
 const outputDiv = document.getElementById('fight-scene-output');
 
+const mode1v1Btn = document.getElementById('mode-1v1');
+const modeTeamBtn = document.getElementById('mode-team');
+const soloSelectors = document.getElementById('solo-selectors');
+const teamSelectors = document.getElementById('team-selectors');
+
+const team1Select = document.getElementById('team1-select');
+const team2Select = document.getElementById('team2-select');
+const addTeam1Btn = document.getElementById('add-to-team1');
+const addTeam2Btn = document.getElementById('add-to-team2');
+const team1ListDiv = document.getElementById('team1-list');
+const team2ListDiv = document.getElementById('team2-list');
+
+let currentMode = '1v1';
+let team1 = [];
+let team2 = [];
+
 // --- Preference Elements ---
 const includeDialogueCheckbox = document.getElementById('include-dialogue');
 const dialogueOptionsDiv = document.getElementById('dialogue-options');
@@ -50,17 +66,21 @@ function populateDropdowns() {
     // Clear existing options
     character1Select.innerHTML = '';
     character2Select.innerHTML = '';
+    team1Select.innerHTML = '';
+    team2Select.innerHTML = '';
 
     characters.forEach(character => {
-        const option1 = document.createElement('option');
-        option1.value = character;
-        option1.textContent = character;
-        character1Select.appendChild(option1);
-
-        const option2 = document.createElement('option');
-        option2.value = character;
-        option2.textContent = character;
-        character2Select.appendChild(option2);
+        const createOption = () => {
+            const opt = document.createElement('option');
+            opt.value = character;
+            opt.textContent = character;
+            return opt;
+        };
+        
+        character1Select.appendChild(createOption());
+        character2Select.appendChild(createOption());
+        team1Select.appendChild(createOption());
+        team2Select.appendChild(createOption());
     });
 
     // Set initial values
@@ -77,24 +97,92 @@ function populateDropdowns() {
 
 // Update winner select options dynamically
 function updateWinnerOptions() {
-    const char1 = character1Select.value;
-    const char2 = character2Select.value;
-
     winnerSelect.innerHTML = '<option value="">AI Decides</option>'; // Default option
 
-    if (char1) {
+    if (currentMode === '1v1') {
+        const char1 = character1Select.value;
+        const char2 = character2Select.value;
+        if (char1) {
+            const option1 = document.createElement('option');
+            option1.value = "character1";
+            option1.textContent = char1;
+            winnerSelect.appendChild(option1);
+        }
+        if (char2) {
+            const option2 = document.createElement('option');
+            option2.value = "character2";
+            option2.textContent = char2;
+            winnerSelect.appendChild(option2);
+        }
+    } else {
         const option1 = document.createElement('option');
         option1.value = "character1";
-        option1.textContent = char1;
+        option1.textContent = "Team 1";
         winnerSelect.appendChild(option1);
-    }
-    if (char2) {
+
         const option2 = document.createElement('option');
         option2.value = "character2";
-        option2.textContent = char2;
+        option2.textContent = "Team 2";
         winnerSelect.appendChild(option2);
     }
 }
+
+// Mode switching
+mode1v1Btn.addEventListener('click', () => {
+    currentMode = '1v1';
+    mode1v1Btn.classList.add('active');
+    modeTeamBtn.classList.remove('active');
+    soloSelectors.style.display = 'flex';
+    teamSelectors.style.display = 'none';
+    updateWinnerOptions();
+});
+
+modeTeamBtn.addEventListener('click', () => {
+    currentMode = 'team';
+    modeTeamBtn.classList.add('active');
+    mode1v1Btn.classList.remove('active');
+    soloSelectors.style.display = 'none';
+    teamSelectors.style.display = 'flex';
+    updateWinnerOptions();
+});
+
+function renderTeamLists() {
+    team1ListDiv.innerHTML = '';
+    team1.forEach((char, index) => {
+        const div = document.createElement('div');
+        div.className = 'team-member';
+        div.innerHTML = `<span>${char}</span><span class="remove-btn" data-team="1" data-index="${index}">×</span>`;
+        team1ListDiv.appendChild(div);
+    });
+
+    team2ListDiv.innerHTML = '';
+    team2.forEach((char, index) => {
+        const div = document.createElement('div');
+        div.className = 'team-member';
+        div.innerHTML = `<span>${char}</span><span class="remove-btn" data-team="2" data-index="${index}">×</span>`;
+        team2ListDiv.appendChild(div);
+    });
+}
+
+addTeam1Btn.addEventListener('click', () => {
+    team1.push(team1Select.value);
+    renderTeamLists();
+});
+
+addTeam2Btn.addEventListener('click', () => {
+    team2.push(team2Select.value);
+    renderTeamLists();
+});
+
+document.addEventListener('click', (e) => {
+    if (e.target.classList.contains('remove-btn')) {
+        const team = e.target.dataset.team;
+        const index = parseInt(e.target.dataset.index);
+        if (team === '1') team1.splice(index, 1);
+        else team2.splice(index, 1);
+        renderTeamLists();
+    }
+});
 
 // Add event listeners for character select changes to update winner options
 character1Select.addEventListener('change', updateWinnerOptions);
@@ -102,24 +190,33 @@ character2Select.addEventListener('change', updateWinnerOptions);
 
 // Generate fight scene using AI
 async function generateFightScene() {
-    const char1 = character1Select.value;
-    const char2 = character2Select.value;
-    const desiredWinner = winnerSelect.value; // Get the selected winner option
+    let char1, char2;
+    const desiredWinner = winnerSelect.value; 
+    
+    if (currentMode === '1v1') {
+        char1 = character1Select.value;
+        char2 = character2Select.value;
+        if (!char1 || !char2) {
+            outputDiv.innerHTML = "<p>Please select two characters.</p>";
+            return;
+        }
+        if (char1 === char2) {
+            outputDiv.innerHTML = `<p>Both characters are the same! Maybe ${char1} fights their evil twin or a clone?</p>`;
+            return;
+        }
+    } else {
+        if (team1.length === 0 || team2.length === 0) {
+            outputDiv.innerHTML = "<p>Please add at least one character to each team.</p>";
+            return;
+        }
+        char1 = "Team 1 (" + team1.join(", ") + ")";
+        char2 = "Team 2 (" + team2.join(", ") + ")";
+    }
 
     const includeDialogue = includeDialogueCheckbox.checked;
     const violenceLevel = parseInt(violenceLevelSlider.value); // Get numerical value
     const lengthLevel = parseInt(lengthSlider.value); // Get numerical value
     const modelType = modelTypeSelect.value;
-
-    if (!char1 || !char2) {
-        outputDiv.innerHTML = "<p>Please select two characters.</p>";
-        return;
-    }
-
-    if (char1 === char2) {
-        outputDiv.innerHTML = `<p>Both characters are the same! Maybe ${char1} fights their evil twin or a clone?</p>`;
-        return;
-    }
 
     // Disable button and show loading message
     generateButton.disabled = true;
@@ -187,9 +284,9 @@ async function generateFightScene() {
 
         // Add winner preference
         if (desiredWinner === "character1") {
-            prompt += ` Ensure that ${char1} wins the fight definitively.`;
+            prompt += ` Ensure that ${currentMode === '1v1' ? char1 : 'Team 1'} wins the fight definitively.`;
         } else if (desiredWinner === "character2") {
-            prompt += ` Ensure that ${char2} wins the fight definitively.`;
+            prompt += ` Ensure that ${currentMode === '1v1' ? char2 : 'Team 2'} wins the fight definitively.`;
         } else {
             // If AI decides, just ensure there's a clear winner
             prompt += ` Conclude the scene with a clear winner stated explicitly.`;

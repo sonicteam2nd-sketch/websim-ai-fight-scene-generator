@@ -50,6 +50,86 @@ h2 {
     align-items: center;
 }
 
+.mode-selector {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.mode-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.mode-btn {
+    padding: 8px 20px;
+    font-size: 0.9em;
+    background-color: #cfd8dc;
+    color: #333;
+    border-radius: 20px;
+    box-shadow: none;
+    max-width: fit-content;
+    margin-bottom: 0;
+}
+
+.mode-btn.active {
+    background-color: #3498db;
+    color: white;
+}
+
+.team-column {
+    flex: 1;
+    width: 100%;
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px dashed #b0bec5;
+}
+
+.team-add-row {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.small-btn {
+    padding: 5px 12px;
+    font-size: 1.2em;
+    width: auto;
+    margin-bottom: 0;
+    line-height: 1;
+}
+
+.team-list {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    max-height: 200px;
+    overflow-y: auto;
+    text-align: left;
+}
+
+.team-member {
+    background: #fff;
+    padding: 5px 10px;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.9em;
+}
+
+.remove-btn {
+    color: #e74c3c;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1.1em;
+    padding: 0 5px;
+}
+
 .selector {
     display: flex;
     flex-direction: column;
