@@ -175,5 +175,20 @@ export const locations = [
     "The Iris (Gemini Home Entertainment)",
     "Saint Juans (The Walten Files)",
     "The Clayhill (Don't Hug Me I'm Scared)",
-    "The Grand Divide (The Monument Mythos)"
+    "The Grand Divide (The Monument Mythos)",
+    "Green Hill Zone (Sonic)",
+    "Death Egg (Sonic)",
+    "Midgar (Final Fantasy VII)",
+    "Spencer Mansion (Resident Evil)",
+    "Raccoon City (Resident Evil)",
+    "Silent Hill (Silent Hill)",
+    "The Interstice (Persona 5)",
+    "The Lands Between (Elden Ring)",
+    "Anor Londo (Dark Souls)",
+    "Yharnam (Bloodborne)",
+    "House of Hades (Hades)",
+    "Baldur's Gate (Baldur's Gate 3)",
+    "Wumpa Island (Crash Bandicoot)",
+    "Inkwell Isle (Cuphead)",
+    "Bionis (Xenoblade Chronicles)"
 ];
